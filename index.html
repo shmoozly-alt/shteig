@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Shteig: Shiurim, Podcasts, Music and Seforim to Grow Every Day</title>
+<meta name="description" content="Shteig brings together the newest shiurim, Torah podcasts, moving Jewish music, seforim and paths to grow in ruchniyus.">
+<meta name="theme-color" content="#2f5d7c">
+<meta property="og:title" content="Shteig: grow every day">
+<meta property="og:image" content="assets/brand/social-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/brand/logo-mark.svg" type="image/svg+xml">
+<link rel="icon" href="assets/brand/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="g row">
+    <a class="brand" href="./" aria-label="Shteig home"><img src="assets/brand/logo.svg" alt="Shteig" width="150" height="40"></a>
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+    <form class="search" id="sform" role="search"><input id="q" type="search" placeholder="Search shiurim, podcasts, songs, seforim" aria-label="Search" autocomplete="off"></form>
+    <div class="acct" id="acct"></div>
+  </div>
+</header>
+
+<section class="hero" id="today">
+  <svg class="climb" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" id="climb"></svg>
+  <div class="g hero-in">
+    <div class="hero-left">
+      <div class="hero-text">
+        <p class="hdate" id="hd"></p>
+        <figure class="quote" id="quote" hidden><span class="qmark" aria-hidden="true">“</span><blockquote><p class="qhe" lang="he" dir="rtl" id="qhe"></p><p class="qen" id="qen"></p></blockquote><figcaption id="qby"></figcaption></figure>
+        <h1>Grow a little higher today.</h1>
+        <p class="lede">The newest shiurim, podcasts, niggunim and seforim, gathered from the best Torah sites in English and Hebrew.</p>
+        <div class="hol" id="hol"></div>
+      </div>
+      <div class="pmini" id="parsha"></div>
+      <div class="step">
+        <div class="step-top"><span class="step-label">Today's step</span><span class="streak" id="streak"></span></div>
+        <p id="steptext"></p>
+        <button class="btn-done" id="stepdone">I did it</button>
+      </div>
+    </div>
+    <div class="hero-player">
+      <div class="player" id="feature"></div>
+      <div class="feat-meta"><span class="kick" id="featkick">Featured shiur</span><h2 id="feattitle" dir="auto"></h2><p id="featby" dir="auto"></p></div>
+      <div class="upnext" id="upnext"></div>
+    </div>
+  </div>
+</section>
+
+<section class="learnbar" id="learning"><div class="g">
+  <details id="ldet">
+    <summary><span class="lb-title">Today's learning</span><span class="lb-chips" id="lbchips"></span><span class="lb-more" id="lbmore">All schedules</span></summary>
+    <div class="lpanel">
+      <div class="lphead"><div class="daynav"><button id="dprev" aria-label="Previous day">‹</button><span id="dlabel">Today</span><button id="dnext" aria-label="Next day">›</button></div><p>Every daily learning program, with the day's portion. Tap any one to learn it on Sefaria.</p></div>
+      <div class="sched" id="sched"></div>
+    </div>
+  </details>
+</div></section>
+
+<section class="zbar" id="zmanim"><div class="g">
+  <details id="zdet">
+    <summary><span class="lb-title">Zmanim</span><span class="zplace" id="zplace">Set your zip code</span><span class="znext" id="znext"></span><span class="lb-chips" id="zchips"></span><span class="lb-more">All zmanim</span></summary>
+    <div class="zpanel">
+      <form class="zform" id="zform"><label for="zip">Zip code</label><input id="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="e.g. 11230" autocomplete="postal-code"><button type="submit">Show my zmanim</button><button type="button" class="ghost" id="zgeo">Use my location</button><span class="zmsg" id="zmsg"></span></form>
+      <div class="zgrid" id="zgrid"></div>
+      <p class="zfine">Zmanim calculated with <a href="https://www.hebcal.com" target="_blank" rel="noopener">Hebcal</a>; they can differ by a minute or two from other calendars. For more opinions see <a href="https://www.myzmanim.com" target="_blank" rel="noopener">MyZmanim</a>, and ask your rav for practical halacha.</p>
+    </div>
+  </details>
+</div></section>
+
+<section class="band mineband" id="mine" hidden><div class="g">
+  <div class="shead"><div><h2 id="minetitle">My Shteig</h2><p id="minesub"></p></div></div>
+  <h3 class="sub first" id="mylearnhead">My learning today</h3>
+  <div class="mylearn" id="mylearn"></div>
+  <h3 class="sub">From rabbanim and shows you follow</h3>
+  <div class="rail" id="myfollow"></div>
+  <h3 class="sub">Saved</h3>
+  <div class="rail" id="mysaved"></div>
+</div></section>
+
+<div id="results" class="g band" hidden>
+  <div class="shead"><h2 id="rhead">Search results</h2><button class="ghost" id="rclear">Clear search</button></div>
+  <div id="rbody"></div>
+</div>
+
+<main id="main">
+  <section class="band" id="shiurim"><div class="g">
+    <div class="shead"><div><h2>Shiurim</h2><p>Fresh from TorahAnytime, Rabbi YY Jacobson, Chazaq and more</p></div><span class="he">שיעורים</span></div>
+    <div class="filters" id="vfilters"></div>
+    <div class="split">
+      <div class="vgrid" id="vgrid"></div>
+      <aside class="side"><h3>New on Torah sites</h3><ol class="alist" id="tlist"></ol></aside>
+    </div>
+    <div class="tahead"><h3 class="sub">Best of TorahAnytime</h3><a href="https://torahanytime.com" target="_blank" rel="noopener">torahanytime.com ›</a></div>
+    <div class="rail" id="tabest"></div>
+    <div class="talinks" id="talinks"></div>
+  </div></section>
+
+  <section class="band tint" id="podcasts"><div class="g">
+    <div class="shead"><div><h2>Podcasts</h2><p>Torah, hashkafa, mussar and Jewish history for the commute</p></div><span class="he">פודקאסטים</span></div>
+    <div class="filters" id="pfilters"></div>
+    <div class="pgrid" id="pgrid"></div>
+  </div></section>
+
+  <section class="vstrip" id="watch1" hidden><div class="g">
+    <div class="vshead"><div><span class="vkick">Watch</span><h2>A few minutes of chizuk</h2></div><div class="vctl"><button class="apbtn" data-autoplay aria-pressed="true">Auto-play previews</button><button class="rnav" data-dir="-1" aria-label="Previous">‹</button><button class="rnav" data-dir="1" aria-label="Next">›</button></div></div>
+    <div class="vreel"></div>
+  </div></section>
+
+  <section class="band" id="print"><div class="g">
+    <div class="shead"><div><h2>Torah in Print</h2><p id="printsub">This week's parsha sheets and booklets, to read now or print for Shabbos</p></div><span class="he">עלונים</span></div>
+    <div class="pfeat" id="pfeat"></div>
+    <div class="prhead"><h3 class="sub">More weekly booklets</h3><div class="filters" id="prfilters"></div></div>
+    <div class="pmore" id="pmore"></div>
+    <div class="pdirs" id="pdirs"></div>
+  </div></section>
+
+  <section class="vstrip" id="watch2" hidden><div class="g">
+    <div class="vshead"><div><span class="vkick">Watch next</span><h2>More shiurim to watch</h2></div><div class="vctl"><button class="apbtn" data-autoplay aria-pressed="true">Auto-play previews</button><button class="rnav" data-dir="-1" aria-label="Previous">‹</button><button class="rnav" data-dir="1" aria-label="Next">›</button></div></div>
+    <div class="vreel"></div>
+  </div></section>
+
+  <section class="band night" id="music"><div class="g">
+    <div class="shead"><div><h2>Relax &amp; Recharge</h2><p>The most moving songs from Baruch Levine, Avraham Fried, Shwekey, Ishay Ribo and more</p></div><span class="he">ניגונים</span></div>
+    <div class="jukebox">
+      <div class="player big" id="mplayer"></div>
+      <div class="playlist"><h3 id="mnow" dir="auto"></h3><ol id="mlist"></ol></div>
+    </div>
+    <h3 class="sub">New releases</h3>
+    <div class="rail" id="mnew"></div>
+  </div></section>
+
+  <section class="band" id="inspiration"><div class="g">
+    <div class="shead"><div><h2>Inspiration</h2><p>Chizuk, stories and big ideas</p></div><span class="he">חיזוק</span></div>
+    <div class="igrid" id="igrid"></div>
+    <h3 class="sub">Talks that move you</h3>
+    <div class="rail" id="talks"></div>
+  </div></section>
+
+  <section class="band tint2" id="hebrew" dir="rtl" lang="he"><div class="g">
+    <div class="shead"><div><h2>בעברית</h2><p>שיעורים, מאמרים ותוכניות לימוד מישראל: עולמות, אתר ישיבה, מכון מאיר, הידברות ועוד</p></div></div>
+    <div class="split">
+      <div class="vgrid" id="hvgrid"></div>
+      <aside class="side"><h3>חדש באתרים</h3><ol class="alist" id="hlist"></ol></aside>
+    </div>
+  </div></section>
+
+  <section class="band" id="seforim"><div class="g">
+    <div class="shead"><div><h2>Seforim</h2><p>New arrivals from Z. Berman and other seforim stores. Each one opens on the store's site to buy.</p></div><span class="he">ספרים</span></div>
+    <div id="featstore"></div>
+    <div class="rail books" id="books"></div>
+    <div class="stores" id="stores"></div>
+  </div></section>
+
+  <section class="vstrip" id="watch3" hidden><div class="g">
+    <div class="vshead"><div><span class="vkick">Watch</span><h2>Stories and talks that stay with you</h2></div><div class="vctl"><button class="apbtn" data-autoplay aria-pressed="true">Auto-play previews</button><button class="rnav" data-dir="-1" aria-label="Previous">‹</button><button class="rnav" data-dir="1" aria-label="Next">›</button></div></div>
+    <div class="vreel"></div>
+  </div></section>
+
+  <section class="band climbband" id="grow"><div class="g">
+    <div class="shead"><div><h2>Paths to Grow</h2><p>Derech halimud and ruchniyus, one step at a time</p></div><span class="he">דרך הלימוד</span></div>
+    <div class="paths" id="paths"></div>
+  </div></section>
+
+  <section class="band" id="tools"><div class="g">
+    <div class="shead"><div><h2>Learning Tools</h2><p>Handy tools for your seder, built right in, plus the best tools on the web</p></div><span class="he">כלים</span></div>
+    <div class="tgrid3">
+      <div class="tool" id="ttimer">
+        <h3>Learning timer</h3><p class="tsub">Track your seder. Your minutes are saved for you.</p>
+        <div class="tclock" id="tclock" aria-live="polite">0:00:00</div>
+        <div class="tbtns"><button class="tbtn main" id="tstart">Start learning</button><button class="tbtn" id="treset">Reset</button></div>
+        <div class="tweek" id="tweek" aria-label="Minutes learned this week"></div>
+      </div>
+      <div class="tool">
+        <h3>Gematria</h3><p class="tsub">Type Hebrew letters to see their numerical value.</p>
+        <label class="tlab" for="gin">Word or phrase</label>
+        <input id="gin" dir="rtl" lang="he" placeholder="שטייג" autocomplete="off">
+        <div class="gout"><span class="gnum" id="gnum">0</span><span class="gnote" id="gnote">Standard count (mispar hechrachi)</span></div>
+      </div>
+      <div class="tool">
+        <h3>Hebrew date</h3><p class="tsub">Pick any date to see the Hebrew date and that week's parsha.</p>
+        <label class="tlab" for="hdin">Date</label>
+        <input id="hdin" type="date">
+        <div class="hdout"><span class="hdhe" id="hdhe" lang="he" dir="rtl"></span><span class="hden" id="hden"></span><span class="hdpar" id="hdpar"></span></div>
+      </div>
+    </div>
+    <h3 class="sub">More tools on the web</h3>
+    <div class="tgroups" id="tlinks"></div>
+  </div></section>
+
+  <section class="band" id="sources"><div class="g">
+    <div class="shead"><div><h2>Every Shteig source</h2><p id="srccount"></p></div></div>
+    <div class="dir" id="dir"></div>
+  </div></section>
+</main>
+
+<div class="audiobar" id="audiobar" hidden>
+  <div class="g ab-in">
+    <img id="abimg" alt="" width="48" height="48">
+    <div class="ab-text"><strong id="abtitle" dir="auto"></strong><span id="abshow" dir="auto"></span></div>
+    <audio id="audio" controls preload="none"></audio>
+    <button class="ab-x" id="abclose" aria-label="Close player">×</button>
+  </div>
+</div>
+
+<button class="newpill" id="newpill" hidden></button>
+
+<div class="modal" id="modal" hidden><div class="mcard" role="dialog" aria-modal="true" aria-label="Your account"><button class="mx" id="mclose" aria-label="Close">×</button><div id="mbody"></div></div></div>
+
+<footer class="foot"><div class="g">
+  <img src="assets/brand/logo-white.svg" alt="Shteig" width="200" height="54">
+  <div class="fcols" id="fcols"></div>
+  <p class="fine"><span id="updated"></span> Shteig links to and embeds content from its original publishers and is not affiliated with them. Contact: hello@shteig.com (sample)</p>
+  <p class="fine"><button class="apbtn foot-ap" data-autoplay aria-pressed="true">Auto-play video previews</button> Previews play silently as you scroll; tap one for sound.</p>
+</div></footer>
+
+<script src="assets/vendor/hebcal-core.min.js" defer></script>
+<script src="config/firebase.js"></script>
+<script src="assets/account.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

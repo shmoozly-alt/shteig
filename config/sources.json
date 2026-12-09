@@ -1,0 +1,1547 @@
+{
+  "sections": [
+    {
+      "id": "today",
+      "name": "Today",
+      "he": "היום",
+      "blurb": "Parsha, Shnayim Mikra and daily learning",
+      "nav": false
+    },
+    {
+      "id": "shiurim",
+      "name": "Shiurim",
+      "he": "שיעורים",
+      "blurb": "The newest shiurim and Torah videos"
+    },
+    {
+      "id": "podcasts",
+      "name": "Podcasts",
+      "he": "פודקאסטים",
+      "blurb": "Torah, hashkafa, mussar and Jewish history for the road"
+    },
+    {
+      "id": "print",
+      "name": "Torah in Print",
+      "nav": "In Print",
+      "he": "עלונים",
+      "blurb": "This week's parsha sheets and booklets, ready to read or print for Shabbos"
+    },
+    {
+      "id": "music",
+      "name": "Relax & Recharge",
+      "he": "ניגונים",
+      "blurb": "Moving songs from the best Jewish singers",
+      "nav": "Music"
+    },
+    {
+      "id": "inspiration",
+      "name": "Inspiration",
+      "he": "חיזוק",
+      "blurb": "Articles and talks for chizuk and growth"
+    },
+    {
+      "id": "hebrew",
+      "name": "בעברית",
+      "he": "בעברית",
+      "blurb": "שיעורים, מאמרים ותוכניות לימוד מישראל"
+    },
+    {
+      "id": "seforim",
+      "name": "Seforim",
+      "he": "ספרים",
+      "blurb": "New seforim and books from leading stores"
+    },
+    {
+      "id": "grow",
+      "name": "Paths to Grow",
+      "he": "דרך הלימוד",
+      "blurb": "Derech halimud and ruchniyus, one step at a time",
+      "nav": "Grow"
+    },
+    {
+      "id": "tools",
+      "name": "Learning Tools",
+      "nav": "Tools",
+      "he": "כלים",
+      "blurb": "A learning timer, gematria, Hebrew dates and the best tools for learning"
+    }
+  ],
+  "sites": [
+    {
+      "name": "TorahAnytime",
+      "url": "https://www.torahanytime.com",
+      "section": "shiurim",
+      "desc": "Thousands of free video and audio shiurim",
+      "feed": false
+    },
+    {
+      "name": "YUTorah",
+      "url": "https://www.yutorah.org",
+      "section": "shiurim",
+      "desc": "Huge shiur archive from Yeshiva University's rabbanim",
+      "feed": true
+    },
+    {
+      "name": "OU Torah",
+      "url": "https://outorah.org",
+      "section": "shiurim",
+      "desc": "Daf Yomi, parsha, halacha and more from the OU",
+      "feed": true
+    },
+    {
+      "name": "Torah.org",
+      "url": "https://torah.org",
+      "section": "shiurim",
+      "desc": "Parsha and mussar series from many rabbanim",
+      "feed": true
+    },
+    {
+      "name": "Ohr Somayach",
+      "url": "https://ohr.edu",
+      "section": "shiurim",
+      "desc": "Parsha, Q&A, hashkafa and Torah articles",
+      "feed": true
+    },
+    {
+      "name": "TheYeshiva.net",
+      "url": "https://www.theyeshiva.net",
+      "section": "shiurim",
+      "desc": "Classes from Rabbi YY Jacobson",
+      "feed": false
+    },
+    {
+      "name": "Kol Halashon",
+      "url": "https://www.kolhalashon.com",
+      "section": "shiurim",
+      "desc": "Shiurim in Hebrew, English and Yiddish, by phone and online",
+      "feed": false
+    },
+    {
+      "name": "Chabad.org",
+      "url": "https://www.chabad.org",
+      "section": "shiurim",
+      "desc": "Parsha, halacha, Chassidus and daily study",
+      "feed": false
+    },
+    {
+      "name": "Aish",
+      "url": "https://aish.com",
+      "section": "inspiration",
+      "desc": "Articles and videos on growth, relationships and parsha",
+      "feed": true
+    },
+    {
+      "name": "Mishpacha",
+      "url": "https://mishpacha.com",
+      "section": "inspiration",
+      "desc": "Feature stories and columns",
+      "feed": true
+    },
+    {
+      "name": "Jewish Action",
+      "url": "https://jewishaction.com",
+      "section": "inspiration",
+      "desc": "The OU's magazine",
+      "feed": true
+    },
+    {
+      "name": "18Forty",
+      "url": "https://18forty.org",
+      "section": "inspiration",
+      "desc": "Long-form conversations on faith and hashkafa",
+      "feed": true
+    },
+    {
+      "name": "Chazaq",
+      "url": "https://www.chazaq.org",
+      "section": "inspiration",
+      "desc": "Shiurim, events and Torah Talks for chizuk",
+      "feed": false
+    },
+    {
+      "name": "Power of Speech",
+      "url": "https://www.powerofspeech.org",
+      "section": "inspiration",
+      "desc": "Chofetz Chaim Heritage Foundation: shemiras halashon",
+      "feed": false
+    },
+    {
+      "name": "Partners in Torah",
+      "url": "https://www.partnersintorah.org",
+      "section": "inspiration",
+      "desc": "Free one-on-one learning partners",
+      "feed": false
+    },
+    {
+      "name": "עולמות",
+      "url": "https://olamot.net",
+      "section": "hebrew",
+      "lang": "he",
+      "desc": "תוכניות לימוד בעיון: דף יומי, פרשה, הלכה ומחשבה",
+      "feed": true
+    },
+    {
+      "name": "אתר ישיבה",
+      "url": "https://www.yeshiva.org.il",
+      "section": "hebrew",
+      "lang": "he",
+      "desc": "יהדות, שיעורים, זמנים ושאלות ותשובות",
+      "feed": true
+    },
+    {
+      "name": "מכון מאיר",
+      "url": "https://meirtv.com",
+      "section": "hebrew",
+      "lang": "he",
+      "desc": "ערוץ מאיר: אלפי שיעורים בווידאו ובאודיו",
+      "feed": true
+    },
+    {
+      "name": "הידברות",
+      "url": "https://www.hidabroot.org",
+      "section": "hebrew",
+      "lang": "he",
+      "desc": "שיעורי תורה, הרצאות וכתבות",
+      "feed": true
+    },
+    {
+      "name": "עולם התורה",
+      "url": "https://olamhatora.net",
+      "section": "hebrew",
+      "lang": "he",
+      "desc": "מיטב שיעורי התורה של הרבנים בארץ",
+      "feed": true
+    },
+    {
+      "name": "דעת",
+      "url": "https://www.daat.ac.il",
+      "section": "hebrew",
+      "lang": "he",
+      "desc": "ספרייה תורנית ומאמרים במגוון נושאים",
+      "feed": false
+    },
+    {
+      "name": "Sefaria",
+      "url": "https://www.sefaria.org",
+      "section": "grow",
+      "desc": "Free library of classic texts in Hebrew and English",
+      "feed": false
+    },
+    {
+      "name": "HebrewBooks",
+      "url": "https://hebrewbooks.org",
+      "section": "grow",
+      "desc": "Free scans of tens of thousands of seforim",
+      "feed": false
+    },
+    {
+      "name": "AllDaf",
+      "url": "https://alldaf.org",
+      "section": "grow",
+      "desc": "The OU's Daf Yomi hub with shiurim on every daf",
+      "feed": false
+    },
+    {
+      "name": "Kollel Iyun Hadaf",
+      "url": "https://dafyomi.co.il",
+      "section": "grow",
+      "desc": "Daf Yomi review questions, charts and insights",
+      "feed": false
+    },
+    {
+      "name": "Halachipedia",
+      "url": "https://halachipedia.com",
+      "section": "grow",
+      "desc": "Searchable halacha summaries with sources",
+      "feed": false
+    },
+    {
+      "name": "Hebcal",
+      "url": "https://www.hebcal.com",
+      "section": "grow",
+      "desc": "Jewish calendar, zmanim and candle-lighting times",
+      "feed": false
+    }
+  ],
+  "youtube": [
+    {
+      "name": "TorahAnytime",
+      "id": "UC7BFmSXP4mHMNSvWUaqg2uQ",
+      "section": "shiurim"
+    },
+    {
+      "name": "Rabbi YY Jacobson",
+      "id": "UCwiVeBUpUQGOLhEd9DSMMrg",
+      "section": "shiurim"
+    },
+    {
+      "name": "Chazaq",
+      "id": "UCCSfPe_mQfb3-zxY4DAcvmw",
+      "section": "shiurim"
+    },
+    {
+      "name": "Aish",
+      "id": "UCWjLSXyE33LhneyQ76JecGA",
+      "section": "inspiration"
+    },
+    {
+      "name": "Dirshu Global",
+      "id": "UCXqshpeGaXeMtz0SoOUk5CQ",
+      "section": "hebrew"
+    },
+    {
+      "name": "הידברות",
+      "id": "UCzqiIOm_TUH0lG3pwlbMkyA",
+      "section": "hebrew"
+    },
+    {
+      "name": "הרב זמיר כהן",
+      "id": "UCQDDeGFnMl4Wj7QogO_5Gvg",
+      "section": "hebrew"
+    },
+    {
+      "name": "Baruch Levine",
+      "id": "UCvmd0HODk1AifuiCMvhy57g",
+      "section": "music"
+    },
+    {
+      "name": "Benny Friedman",
+      "id": "UCefarW8iWzuNO7NedV-om-w",
+      "section": "music"
+    },
+    {
+      "name": "Avraham Fried",
+      "id": "UCYCWdJniUxe41JbVwO0_SLA",
+      "section": "music"
+    },
+    {
+      "name": "Yaakov Shwekey",
+      "id": "UC-iTQfrv8pVLjlErZquyJ6Q",
+      "section": "music"
+    },
+    {
+      "name": "Mordechai Shapiro",
+      "id": "UCTVRe7FcTlGJ3fbTpdVLpTQ",
+      "section": "music"
+    },
+    {
+      "name": "Motty Steinmetz",
+      "id": "UCjh-noHUsafx_CSiieHNXFg",
+      "section": "music"
+    },
+    {
+      "name": "Ishay Ribo",
+      "id": "UCHwxQ7twj_VWIPMcJ3Zdyqg",
+      "section": "music"
+    },
+    {
+      "name": "Shulem",
+      "id": "UCYMQ1v0VToIUyqojpVkR_0w",
+      "section": "music"
+    }
+  ],
+  "podcasts": [
+    {
+      "name": "Meaningful People",
+      "host": "Nachi Gordon",
+      "apple": "1502942214",
+      "topic": "Torah Personalities",
+      "filter": "torah-only"
+    },
+    {
+      "name": "Inspiration for the Nation",
+      "host": "Yaakov Langer (Living Lchaim)",
+      "apple": "1619028254",
+      "topic": "Torah Personalities",
+      "filter": "torah-only"
+    },
+    {
+      "name": "The Parsha Podcast",
+      "host": "Rabbi Yaakov Wolbe",
+      "apple": "1163966747",
+      "topic": "Parsha & Torah"
+    },
+    {
+      "name": "All Classes",
+      "host": "Rabbi YY Jacobson",
+      "apple": "1092920184",
+      "topic": "Parsha & Torah"
+    },
+    {
+      "name": "The Rabbi Sacks Legacy",
+      "host": "Rabbi Jonathan Sacks",
+      "apple": "796183168",
+      "topic": "Parsha & Torah"
+    },
+    {
+      "name": "Rabbi Daniel Glatstein Podcast",
+      "host": "Rabbi Daniel Glatstein",
+      "apple": "1539348878",
+      "topic": "Parsha & Torah"
+    },
+    {
+      "name": "Parsha Podcast with Ari Goldwag",
+      "host": "Ari Goldwag",
+      "apple": "207936024",
+      "topic": "Parsha & Torah"
+    },
+    {
+      "name": "This Jewish Life",
+      "host": "Rabbi Yaakov Wolbe",
+      "apple": "594057644",
+      "topic": "Hashkafa"
+    },
+    {
+      "name": "The Q&A with Rabbi Breitowitz",
+      "host": "Rabbi Dr. Yitzchak Breitowitz",
+      "apple": "1479338239",
+      "topic": "Hashkafa"
+    },
+    {
+      "name": "The Rabbi Orlofsky Show",
+      "host": "Rabbi Dovid Orlofsky",
+      "apple": "1438470738",
+      "topic": "Hashkafa"
+    },
+    {
+      "name": "Rabbi Dr. Akiva Tatz",
+      "host": "Rabbi Dr. Akiva Tatz",
+      "apple": "1577510972",
+      "topic": "Hashkafa"
+    },
+    {
+      "name": "Rabbi Daniel Kalish Shiurim",
+      "host": "Rabbi Daniel Kalish",
+      "apple": "1562549987",
+      "topic": "Mussar & Emunah"
+    },
+    {
+      "name": "A Torah State of Mind",
+      "host": "Rabbi Shlomo Farhi",
+      "apple": "1445072206",
+      "topic": "Mussar & Emunah"
+    },
+    {
+      "name": "Living with Emunah",
+      "host": "Rabbi Efrem Goldberg",
+      "apple": "1486231244",
+      "topic": "Mussar & Emunah"
+    },
+    {
+      "name": "Jewish Inspiration Podcast",
+      "host": "Rabbi Aryeh Wolbe",
+      "apple": "1476610783",
+      "topic": "Mussar & Emunah"
+    },
+    {
+      "name": "The Ethics Podcast (Pirkei Avos)",
+      "host": "Rabbi Yaakov Wolbe",
+      "apple": "1298330359",
+      "topic": "Mussar & Emunah"
+    },
+    {
+      "name": "Daf Yomi with Rabbi Shalom Rosner",
+      "host": "Rabbi Shalom Rosner",
+      "apple": "854634399",
+      "topic": "Daf & Halacha"
+    },
+    {
+      "name": "Lakewood Daf Yomi",
+      "host": "Sruly Bornstein",
+      "apple": "1397135616",
+      "topic": "Daf & Halacha"
+    },
+    {
+      "name": "Halacha Headlines",
+      "host": "Dovid Lichtenstein",
+      "apple": "1048703487",
+      "topic": "Daf & Halacha"
+    },
+    {
+      "name": "Daily Halacha",
+      "host": "Rabbi Eli J. Mansour",
+      "apple": "389061788",
+      "topic": "Daf & Halacha"
+    },
+    {
+      "name": "Jewish History with Rabbi Dr. Dovid Katz",
+      "host": "Rabbi Dr. Dovid Katz",
+      "apple": "1376833321",
+      "topic": "Jewish History"
+    },
+    {
+      "name": "Gedolei Torah",
+      "host": "Rabbi Aaron Lopiansky",
+      "apple": "1522966208",
+      "topic": "Jewish History"
+    },
+    {
+      "name": "The Chassidic Story Project",
+      "host": "Barak Hullman",
+      "apple": "1448713988",
+      "topic": "Chassidus & Stories"
+    },
+    {
+      "name": "SoulWords",
+      "host": "Rabbi Shais Taub",
+      "apple": "1450892501",
+      "topic": "Chassidus & Stories"
+    },
+    {
+      "name": "Inward",
+      "host": "Rabbi Joey Rosenfeld",
+      "apple": "1451557365",
+      "topic": "Chassidus & Stories"
+    }
+  ],
+  "stores": [
+    {
+      "name": "Z. Berman Books",
+      "url": "https://zbermanbooks.com",
+      "desc": "One of the largest seforim stores: Hebrew and English seforim, new releases every week",
+      "newUrl": "https://zbermanbooks.com/seforim-books/new-releases",
+      "featured": true,
+      "ref": ""
+    },
+    {
+      "name": "Judaica Square",
+      "url": "https://judaicasquare.com",
+      "desc": "Lakewood seforim store: ArtScroll, Feldheim and more",
+      "ref": ""
+    },
+    {
+      "name": "Israel Bookshop",
+      "url": "https://www.israelbookshop.com",
+      "desc": "Publisher and store for English and Hebrew seforim",
+      "ref": ""
+    },
+    {
+      "name": "Seforim Place",
+      "url": "https://seforimplace.com",
+      "desc": "Online seforim store: Chumash, Gemara, Siddur and more",
+      "ref": ""
+    },
+    {
+      "name": "Seforim Deals",
+      "url": "https://seforimdeals.com",
+      "desc": "Discounted seforim and Jewish books",
+      "ref": ""
+    },
+    {
+      "name": "Judaica Spot",
+      "url": "https://judaicaspot.com",
+      "desc": "Large seforim and books catalog",
+      "ref": ""
+    },
+    {
+      "name": "Feldheim",
+      "url": "https://www.feldheim.com",
+      "desc": "Torah books and new releases from Feldheim Publishers",
+      "ref": ""
+    },
+    {
+      "name": "ArtScroll",
+      "url": "https://www.artscroll.com",
+      "desc": "Chumashim, siddurim, Talmud and books",
+      "ref": ""
+    },
+    {
+      "name": "Eichlers",
+      "url": "https://www.eichlers.com",
+      "desc": "Major Judaica and seforim store",
+      "ref": ""
+    },
+    {
+      "name": "The Judaica Place",
+      "url": "https://www.judaicaplace.com",
+      "desc": "Sifrei kodesh with everyday discounts",
+      "ref": ""
+    }
+  ],
+  "featured": {
+    "songs": [
+      {
+        "id": "wYUpuCZJLxQ",
+        "title": "Vezakeini (HASC 20)",
+        "artist": "Baruch Levine"
+      },
+      {
+        "id": "1ExMkPeIghE",
+        "title": "Vezakeini at the Siyum HaShas, MetLife Stadium",
+        "artist": "Baruch Levine & Shloime Daskal"
+      },
+      {
+        "id": "CleHfz65DmY",
+        "title": "V'shavu Banim",
+        "artist": "Benny Friedman & Baruch Levine"
+      },
+      {
+        "id": "YTlv0w-GYok",
+        "title": "Kumzitz Alive!",
+        "artist": "Baruch Levine"
+      },
+      {
+        "id": "WdCBebC87Ak",
+        "title": "Shalom Aleichem (Live 2019)",
+        "artist": "Avraham Fried"
+      },
+      {
+        "id": "ll1lmYk8Bh0",
+        "title": "Vehi Sheamda",
+        "artist": "Ishay Ribo & Yaakov Shwekey"
+      },
+      {
+        "id": "7J98H8rHo6I",
+        "title": "Vehi Sheamda (Orlando 2023)",
+        "artist": "Yaakov Shwekey & Akiva"
+      },
+      {
+        "id": "8Be-_tkVljQ",
+        "title": "Lo Lehinam",
+        "artist": "Ishay Ribo"
+      },
+      {
+        "id": "JN5AVdAzmzU",
+        "title": "Hakol Mishamayim",
+        "artist": "Mordechai Shapiro"
+      },
+      {
+        "id": "_t0noOQQdME",
+        "title": "Ki Hinei Kachomer",
+        "artist": "Shulem Lemmer & Shira Choir"
+      },
+      {
+        "id": "KjSHEb1jU5U",
+        "title": "Ribono Shel Olam (Chabad)",
+        "artist": "Motty Steinmetz"
+      }
+    ],
+    "talks": [
+      {
+        "id": "he1NwdUm5aI",
+        "title": "Hashem Listens",
+        "speaker": "Rabbi Fischel Schachter"
+      },
+      {
+        "id": "8Sk32Jd57Ng",
+        "title": "There's Only One Boss",
+        "speaker": "Rabbi Fischel Schachter"
+      },
+      {
+        "id": "BCFZCXflJm4",
+        "title": "One of the Greatest Miracles of Jewish Survival",
+        "speaker": "Rabbi YY Jacobson"
+      },
+      {
+        "id": "RPFYdqKDk2Q",
+        "title": "This Year Will Be Different",
+        "speaker": "Baruch Levine, Torah Umesorah"
+      },
+      {
+        "id": "H4m1qaJ8n28",
+        "title": "The Greatest Life",
+        "speaker": "Rabbi Yehoshua Goodman, Chazaq Torah Talks"
+      }
+    ]
+  },
+  "paths": [
+    {
+      "title": "Daf Yomi",
+      "he": "דף יומי",
+      "what": "One daf of Gemara a day, together with learners around the world. The cycle finishes Shas in about seven and a half years.",
+      "step": "Pick a fixed time and one maggid shiur, and start with today's daf.",
+      "links": [
+        [
+          "AllDaf",
+          "https://alldaf.org"
+        ],
+        [
+          "Kollel Iyun Hadaf",
+          "https://dafyomi.co.il"
+        ],
+        [
+          "Daf Yomi podcasts",
+          "#podcasts"
+        ]
+      ]
+    },
+    {
+      "title": "Halacha every day",
+      "he": "הלכה יומית",
+      "what": "A few halachos a day adds up to knowing how to live a Torah day, from the moment you wake up.",
+      "step": "Learn two halachos a day from a Mishna Berura or a daily halacha shiur.",
+      "links": [
+        [
+          "Dirshu Mishna Berura shiurim",
+          "https://www.youtube.com/channel/UCnN_d60j3bu0Kgil7O3Eq7g"
+        ],
+        [
+          "Halachipedia",
+          "https://halachipedia.com"
+        ],
+        [
+          "Daily Halacha podcast",
+          "#podcasts"
+        ]
+      ]
+    },
+    {
+      "title": "Learning b'iyun",
+      "he": "לימוד בעיון",
+      "what": "Slow, in-depth learning: a sugya from the Gemara through the Rishonim to the halacha.",
+      "step": "Choose one sugya and learn it inside with a source sheet before listening to a shiur on it.",
+      "links": [
+        [
+          "עולמות: תוכניות לימוד בעיון",
+          "https://olamot.net"
+        ],
+        [
+          "Sefaria",
+          "https://www.sefaria.org"
+        ],
+        [
+          "HebrewBooks",
+          "https://hebrewbooks.org"
+        ]
+      ]
+    },
+    {
+      "title": "Mussar & middos",
+      "he": "מוסר ומידות",
+      "what": "Working on one middah at a time with a daily seder of mussar.",
+      "step": "Learn five minutes of Mesilas Yesharim or Pirkei Avos each day and pick one middah for the week.",
+      "links": [
+        [
+          "Daily mussar shiurim",
+          "#podcasts"
+        ],
+        [
+          "Mesilas Yesharim on Sefaria",
+          "https://www.sefaria.org/Mesillat_Yesharim"
+        ]
+      ]
+    },
+    {
+      "title": "Emunah & bitachon",
+      "he": "אמונה ובטחון",
+      "what": "Strengthening trust in Hashem through learning, stories and talks.",
+      "step": "Listen to one emunah shiur this week and write down one idea to think about each morning.",
+      "links": [
+        [
+          "Living with Emunah",
+          "#podcasts"
+        ],
+        [
+          "Inspiration talks",
+          "#inspiration"
+        ]
+      ]
+    },
+    {
+      "title": "Shemiras halashon",
+      "he": "שמירת הלשון",
+      "what": "Guarding speech, one of the most practical ways to grow every day.",
+      "step": "Learn the daily two halachos of Sefer Chofetz Chaim.",
+      "links": [
+        [
+          "Power of Speech",
+          "https://www.powerofspeech.org"
+        ]
+      ]
+    },
+    {
+      "title": "Find a chavrusa",
+      "he": "חברותא",
+      "what": "Learning with a partner keeps you consistent and makes the learning come alive.",
+      "step": "Set one fixed weekly time with a friend, by phone if needed.",
+      "links": [
+        [
+          "Partners in Torah",
+          "https://www.partnersintorah.org"
+        ]
+      ]
+    }
+  ],
+  "steps": [
+    "Learn two halachos of shemiras halashon today.",
+    "Say one bracha slowly today, thinking about each word.",
+    "Swap one drive's music or news for a shiur or podcast.",
+    "Before Shacharis, choose one middah to work on today.",
+    "Call a friend and learn together for ten minutes.",
+    "Review something you learned yesterday before starting something new.",
+    "Learn one mishnah of Pirkei Avos and think about it during the day.",
+    "Give a compliment you mean to someone at home.",
+    "Daven one tefillah today from a siddur with a translation or commentary.",
+    "Write down one thing you are grateful to Hashem for tonight.",
+    "Set a fixed time for learning tomorrow and put it in your calendar.",
+    "Listen to one moving niggun and let it lift your mood.",
+    "Do one act of chessed for someone who won't know it was you.",
+    "Learn today's daf, or just its first line, to join the daf."
+  ],
+  "episodeFilter": {
+    "note": "Used for podcasts marked \"filter\": \"torah-only\". An episode is shown only if its title or description has a word from 'require' and none from 'block'. Add an exact episode title to 'blockedTitles' to hide it.",
+    "require": [
+      "rabbi",
+      "rav ",
+      "r' ",
+      "rebbetzin",
+      "rosh yeshiva",
+      "rosh hayeshiva",
+      "mashgiach",
+      "rebbe",
+      "admor",
+      "gadol",
+      "gedolim",
+      "torah",
+      "yeshiva",
+      "kollel",
+      "gemara",
+      "daf yomi",
+      "shiur",
+      "halacha",
+      "tzaddik",
+      "tzadik",
+      "chassid",
+      "chasid",
+      "emunah",
+      "bitachon",
+      "tefillah",
+      "teshuva",
+      "mussar",
+      "middos",
+      "chizuk",
+      "kiddush hashem",
+      "shabbos",
+      "yom tov",
+      "parsha",
+      "seforim",
+      "maggid",
+      "mekubal",
+      "posek",
+      "dayan",
+      "chesed",
+      "kiruv",
+      "hashem"
+    ],
+    "block": [
+      "divorce",
+      "divorced",
+      "abuse",
+      "abused",
+      "molest",
+      "assault",
+      "suicide",
+      "addiction",
+      "addict",
+      "overdose",
+      "rehab",
+      "therapy",
+      "therapist",
+      "trauma",
+      "mental health",
+      "depression",
+      "anxiety",
+      "off the derech",
+      "otd",
+      "left religion",
+      "scandal",
+      "crime",
+      "criminal",
+      "charges",
+      "arrest",
+      "prison",
+      "jail",
+      "lawsuit",
+      "court",
+      "politic",
+      "election",
+      "campaign",
+      "voting",
+      "debate",
+      "hostage",
+      "terror",
+      "bombing",
+      "gaza",
+      "october 7",
+      "murder",
+      "killed",
+      "custody",
+      "agunah",
+      "sexual",
+      "drug"
+    ],
+    "blockedTitles": []
+  },
+  "torahanytime": {
+    "speakersUrl": "https://torahanytime.com/speakers",
+    "best": [
+      {
+        "id": "he1NwdUm5aI",
+        "title": "Hashem Listens",
+        "speaker": "R' Fischel Schachter"
+      },
+      {
+        "id": "8Sk32Jd57Ng",
+        "title": "There's Only One Boss",
+        "speaker": "R' Fischel Schachter"
+      },
+      {
+        "id": "z7mZIvUZngU",
+        "title": "Huge Advice for Raising Kids",
+        "speaker": "R' Paysach Krohn"
+      },
+      {
+        "id": "w5fq11PTu3M",
+        "title": "Chalk on the Bekeshe",
+        "speaker": "R' Paysach Krohn"
+      },
+      {
+        "id": "wE1B6u4jF1U",
+        "title": "Taking the Best Ones",
+        "speaker": "R' Paysach Krohn"
+      },
+      {
+        "id": "BCFZCXflJm4",
+        "title": "One of the Greatest Miracles of Jewish Survival",
+        "speaker": "R' YY Jacobson"
+      },
+      {
+        "id": "KMkG5ox-Vog",
+        "title": "The Story of the Beard and the Jew",
+        "speaker": "R' YY Jacobson"
+      },
+      {
+        "id": "Kc7GKyvfN3s",
+        "title": "A Major Secret in a Successful Marriage",
+        "speaker": "R' YY Jacobson"
+      }
+    ],
+    "lectures": [
+      {
+        "url": "https://torahanytime.com/lectures/298147",
+        "title": "Ahavas Yisroel (Living Lessons animated)",
+        "speaker": "R' Paysach Krohn"
+      },
+      {
+        "url": "https://torahanytime.com/lectures/127873",
+        "title": "Weekly Hashkafa Shiur: Mashiach Ben Yosef",
+        "speaker": "R' Mendel Kessin"
+      },
+      {
+        "url": "https://torahanytime.com/lectures/338467",
+        "title": "Sichos Mussar on the Parsha",
+        "speaker": "R' Elazar Meisels"
+      }
+    ]
+  },
+  "print": {
+    "featured": [
+      {
+        "name": "Torah Wellsprings",
+        "he": "באר הפרשה",
+        "by": "Rabbi Elimelech Biderman",
+        "kind": "wellsprings",
+        "url": "https://torahwellspringsarchive.com/data/catalog.json",
+        "archive": "https://torahwellspringsarchive.com",
+        "lang": "en",
+        "color": "#2d5f8a"
+      },
+      {
+        "name": "Toras Avigdor",
+        "he": "תורת אביגדור",
+        "by": "Rav Avigdor Miller zt\"l",
+        "kind": "pdfpage",
+        "url": "https://torasavigdor.org/parshah/",
+        "archive": "https://torasavigdor.org/parshah/",
+        "lang": "en",
+        "color": "#7a3b2e"
+      },
+      {
+        "name": "Sichos Yisroel",
+        "he": "שיחות ישראל",
+        "by": "Rav Yisroel Brog, Rosh Yeshiva Tiferes Avigdor",
+        "kind": "rss",
+        "url": "https://sichosyisroel.com",
+        "archive": "https://sichosyisroel.com/archive/",
+        "lang": "en",
+        "color": "#3f5a3a"
+      },
+      {
+        "name": "עולמות",
+        "he": "עולמות",
+        "by": "תוכניות לימוד בעיון",
+        "kind": "rss",
+        "url": "https://olamot.net",
+        "archive": "https://olamot.net",
+        "lang": "he",
+        "color": "#4b3fae"
+      }
+    ],
+    "more": [
+      {
+        "name": "At the Shabbos Table",
+        "by": "ArtScroll",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/shabbos-table/",
+        "lang": "en"
+      },
+      {
+        "name": "Zera Shimshon",
+        "by": "On the parsha",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/zera-shimshon/",
+        "lang": "en"
+      },
+      {
+        "name": "Bitachon Weekly",
+        "by": "Bitachon on the parsha",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/bitachon-weekly/",
+        "lang": "en"
+      },
+      {
+        "name": "Sweeter Than Honey",
+        "by": "Weekly divrei Torah",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/sweeter-than-honey/",
+        "lang": "en"
+      },
+      {
+        "name": "Aderaba",
+        "by": "Chofetz Chaim Heritage Foundation",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/aderaba/",
+        "lang": "en"
+      },
+      {
+        "name": "Tiv HaKehilla",
+        "by": "Dirshu",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/tiv-hakehilla/",
+        "lang": "en"
+      },
+      {
+        "name": "Torah Tidbits",
+        "by": "OU Israel",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/torah-tidbits/",
+        "lang": "en"
+      },
+      {
+        "name": "Torah Tavlin",
+        "by": "Stories and insights",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/torah-tavlin/",
+        "lang": "en"
+      },
+      {
+        "name": "Living Appreciation",
+        "by": "Weekly chizuk",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/living-appreciation/",
+        "lang": "en"
+      },
+      {
+        "name": "Wellsprings of Chizzuk",
+        "by": "Weekly chizuk",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/wellsprings-chizzuk/",
+        "lang": "en"
+      },
+      {
+        "name": "Orchos Bitachon",
+        "by": "Bitachon",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/orchos-bitachon/",
+        "lang": "en"
+      },
+      {
+        "name": "Internet Parsha Sheet",
+        "by": "Divrei Torah from many rabbanim",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/internet-parsha-sheet/",
+        "lang": "en"
+      },
+      {
+        "name": "Likras Shabbos",
+        "by": "לקראת שבת",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/likras-shabbos/",
+        "lang": "he"
+      },
+      {
+        "name": "Meoros HaDaf HaYomi",
+        "by": "מאורות הדף היומי",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/meoros-hadaf/",
+        "lang": "he"
+      },
+      {
+        "name": "טיב הקהילה",
+        "by": "דרשו",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/he-f5a028a8/",
+        "lang": "he"
+      },
+      {
+        "name": "משנת השבוע",
+        "by": "עלון שבועי",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/he-b454ca20/",
+        "lang": "he"
+      },
+      {
+        "name": "עמק השבוע",
+        "by": "עלון שבועי",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/he-2f3a5467/",
+        "lang": "he"
+      },
+      {
+        "name": "השגחה פרטית",
+        "by": "סיפורי השגחה",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/he-hashgacha-pratis/",
+        "lang": "he"
+      },
+      {
+        "name": "Mishulchan Shlomo",
+        "by": "On the parsha",
+        "kind": "pdfpage",
+        "url": "https://torahbooklets.com/booklet/mishulchan-shlomo-english/",
+        "lang": "en"
+      }
+    ],
+    "directories": [
+      {
+        "name": "TorahBooklets.com",
+        "desc": "Over 100 weekly booklets in English, Hebrew and Yiddish, by parsha",
+        "url": "https://torahbooklets.com/parshas.html"
+      },
+      {
+        "name": "Torah Wellsprings Archive",
+        "desc": "Every Torah Wellsprings issue in English and Hebrew, by parsha",
+        "url": "https://torahwellspringsarchive.com"
+      },
+      {
+        "name": "Internet Parsha Sheet",
+        "desc": "A weekly collection of divrei Torah from many rabbanim",
+        "url": "https://www.parsha.net/"
+      }
+    ]
+  },
+  "quotes": [
+    {
+      "topic": "Derech halimud",
+      "en": "Every Jew is obligated to learn Torah: poor or rich, healthy or suffering, young or very old.",
+      "he": "כל איש מישראל חייב בתלמוד תורה, בין עני בין עשיר, בין שלם בגופו בין בעל יסורין, בין בחור בין שהיה זקן גדול",
+      "who": "The Rambam",
+      "source": "Hilchos Talmud Torah 1:8"
+    },
+    {
+      "topic": "Growth",
+      "en": "If I am not for myself, who will be for me? And when I am only for myself, what am I? And if not now, when?",
+      "he": "אם אין אני לי מי לי, וכשאני לעצמי מה אני, ואם לא עכשיו אימתי",
+      "who": "Hillel",
+      "source": "Pirkei Avos 1:14"
+    },
+    {
+      "topic": "Growth",
+      "en": "Every person can become a tzaddik like Moshe Rabbeinu.",
+      "he": "כל אדם ראוי לו להיות צדיק כמשה רבינו",
+      "who": "The Rambam",
+      "source": "Hilchos Teshuvah 5:2"
+    },
+    {
+      "topic": "Growth",
+      "en": "It is not upon you to finish the work, yet you are not free to stand back from it.",
+      "he": "לא עליך המלאכה לגמור, ולא אתה בן חורין להבטל ממנה",
+      "who": "Rabbi Tarfon",
+      "source": "Pirkei Avos 2:16"
+    },
+    {
+      "topic": "Growth",
+      "en": "The heart is drawn after one's actions.",
+      "he": "אחרי הפעולות נמשכים הלבבות",
+      "who": "Sefer HaChinuch",
+      "source": "Mitzvah 16"
+    },
+    {
+      "topic": "Derech halimud",
+      "en": "Make your Torah learning fixed. Say little and do much, and greet every person with a pleasant face.",
+      "he": "עשה תורתך קבע, אמור מעט ועשה הרבה, והוי מקבל את כל האדם בסבר פנים יפות",
+      "who": "Shammai",
+      "source": "Pirkei Avos 1:15"
+    },
+    {
+      "topic": "Derech halimud",
+      "en": "When you rise from the sefer, search in what you learned for something you can fulfill.",
+      "he": "וכאשר תקום מן הספר תחפש באשר למדת אם יש בו דבר אשר תוכל לקימו",
+      "who": "The Ramban",
+      "source": "Iggeres HaRamban"
+    },
+    {
+      "topic": "Derech halimud",
+      "en": "Do not say, “When I have free time I will learn,” for perhaps you will never have free time.",
+      "he": "ואל תאמר לכשאפנה אשנה, שמא לא תפנה",
+      "who": "Hillel",
+      "source": "Pirkei Avos 2:4"
+    },
+    {
+      "topic": "Inspiration",
+      "en": "Accustom yourself to speak gently to every person, at all times.",
+      "he": "תתנהג תמיד לדבר בנחת לכל אדם ובכל עת",
+      "who": "The Ramban",
+      "source": "Iggeres HaRamban"
+    },
+    {
+      "topic": "Growth",
+      "en": "According to the effort is the reward.",
+      "he": "לפום צערא אגרא",
+      "who": "Ben Hei Hei",
+      "source": "Pirkei Avos 5:23"
+    },
+    {
+      "topic": "Growth",
+      "en": "The foundation of piety and the root of perfect service is for a person to clarify what his obligation is in his world.",
+      "he": "יסוד החסידות ושרש העבודה התמימה הוא שיתברר ויתאמת אצל האדם מה חובתו בעולמו",
+      "who": "The Ramchal",
+      "source": "Mesilas Yesharim, chapter 1"
+    },
+    {
+      "topic": "Growth",
+      "en": "Who is wise? One who learns from every person. Who is strong? One who conquers his inclination.",
+      "he": "איזהו חכם, הלומד מכל אדם... איזהו גבור, הכובש את יצרו",
+      "who": "Ben Zoma",
+      "source": "Pirkei Avos 4:1"
+    },
+    {
+      "topic": "Inspiration",
+      "en": "It is a great mitzvah to be happy always.",
+      "he": "מצוה גדולה להיות בשמחה תמיד",
+      "who": "Rebbe Nachman of Breslov",
+      "source": "Likutei Moharan II:24"
+    },
+    {
+      "topic": "Inspiration",
+      "en": "Who is rich? One who is happy with his portion.",
+      "he": "איזהו עשיר, השמח בחלקו",
+      "who": "Ben Zoma",
+      "source": "Pirkei Avos 4:1"
+    },
+    {
+      "topic": "Growth",
+      "en": "If you believe that you can damage, believe that you can repair.",
+      "he": "אם אתה מאמין שיכולין לקלקל, תאמין שיכולין לתקן",
+      "who": "Rebbe Nachman of Breslov",
+      "source": "Likutei Moharan II:112"
+    },
+    {
+      "topic": "Growth",
+      "en": "The day is short, the work is great, the reward is much, and the Master of the house is pressing.",
+      "he": "היום קצר והמלאכה מרובה, והפועלים עצלים, והשכר הרבה, ובעל הבית דוחק",
+      "who": "Rabbi Tarfon",
+      "source": "Pirkei Avos 2:15"
+    },
+    {
+      "topic": "Growth",
+      "en": "As long as the candle is still burning, it is still possible to mend.",
+      "he": "",
+      "who": "Rav Yisrael Salanter",
+      "source": "as he heard from a shoemaker working late at night"
+    },
+    {
+      "topic": "Derech halimud",
+      "en": "Turn it over and turn it over, for everything is in it.",
+      "he": "הפך בה והפך בה דכלא בה",
+      "who": "Ben Bag Bag",
+      "source": "Pirkei Avos 5:22"
+    },
+    {
+      "topic": "Growth",
+      "en": "A person should strengthen himself like a lion to rise in the morning for the service of his Creator.",
+      "he": "יתגבר כארי לעמוד בבוקר לעבודת בוראו",
+      "who": "Rav Yosef Karo",
+      "source": "Shulchan Aruch, Orach Chaim 1:1"
+    },
+    {
+      "topic": "Growth",
+      "en": "In a place where there are no people, strive to be a person.",
+      "he": "ובמקום שאין אנשים השתדל להיות איש",
+      "who": "Hillel",
+      "source": "Pirkei Avos 2:5"
+    },
+    {
+      "topic": "Inspiration",
+      "en": "“I place Hashem before me always” is a great principle in the Torah and in the levels of the tzaddikim.",
+      "he": "שויתי ה' לנגדי תמיד, הוא כלל גדול בתורה ובמעלות הצדיקים",
+      "who": "The Rema",
+      "source": "Orach Chaim 1:1"
+    },
+    {
+      "topic": "Growth",
+      "en": "Be bold as a leopard, light as an eagle, swift as a deer and strong as a lion, to do the will of your Father in Heaven.",
+      "he": "הוי עז כנמר, וקל כנשר, רץ כצבי, וגבור כארי, לעשות רצון אביך שבשמים",
+      "who": "Yehuda ben Teima",
+      "source": "Pirkei Avos 5:20"
+    },
+    {
+      "topic": "Growth",
+      "en": "Among the good things Hashem has done for His creations: He prepared for them a path to rise up from the pit of their deeds.",
+      "he": "מן הטובות אשר היטיב השם יתברך עם ברואיו, כי הכין להם הדרך לעלות מתוך פחת מעשיהם",
+      "who": "Rabbeinu Yonah",
+      "source": "Shaarei Teshuvah 1:1"
+    },
+    {
+      "topic": "Derech halimud",
+      "en": "If someone tells you, “I toiled and I found,” believe him.",
+      "he": "יגעתי ומצאתי, תאמין",
+      "who": "Rabbi Yitzchak",
+      "source": "Megillah 6b"
+    },
+    {
+      "topic": "Growth",
+      "en": "Let no Jew ever say, “What am I, and what power do I have to accomplish anything?”",
+      "he": "לא יאמר איש מישראל חלילה מה אני ומה כחי",
+      "who": "Rav Chaim of Volozhin",
+      "source": "Nefesh HaChaim 1:4"
+    },
+    {
+      "topic": "Growth",
+      "en": "In the way a person wishes to go, he is led.",
+      "he": "בדרך שאדם רוצה לילך בה מוליכין אותו",
+      "who": "Chazal",
+      "source": "Makkos 10b"
+    },
+    {
+      "topic": "Growth",
+      "en": "The root of your soul is not the calm of the yetzer tov, but the battle of the yetzer tov.",
+      "he": "",
+      "who": "Rav Yitzchak Hutner",
+      "source": "Pachad Yitzchak, Iggros u'Kesavim 128"
+    },
+    {
+      "topic": "Growth",
+      "en": "One who comes to purify himself is helped from Above.",
+      "he": "הבא לטהר מסייעין אותו",
+      "who": "Reish Lakish",
+      "source": "Shabbos 104a"
+    },
+    {
+      "topic": "Derech halimud",
+      "en": "I did not write this sefer to teach people what they do not know, but to remind them of what they already know.",
+      "he": "לא חברתי הספר הזה ללמד לבני האדם את אשר לא ידעו, אלא להזכירם את הידוע להם כבר",
+      "who": "The Ramchal",
+      "source": "Mesilas Yesharim, introduction"
+    },
+    {
+      "topic": "Inspiration",
+      "en": "Hashem desires the heart.",
+      "he": "רחמנא ליבא בעי",
+      "who": "Chazal",
+      "source": "Sanhedrin 106b"
+    },
+    {
+      "topic": "Inspiration",
+      "en": "A person was created only to delight in Hashem.",
+      "he": "האדם לא נברא אלא להתענג על ה'",
+      "who": "The Ramchal",
+      "source": "Mesilas Yesharim, chapter 1"
+    },
+    {
+      "topic": "Derech halimud",
+      "en": "Words of Torah endure only with one who gives himself over to them completely.",
+      "he": "אין דברי תורה מתקיימין אלא במי שממית עצמו עליה",
+      "who": "Reish Lakish",
+      "source": "Berachos 63b"
+    },
+    {
+      "topic": "Growth",
+      "en": "I created the yetzer hara, and I created the Torah as its remedy.",
+      "he": "בראתי יצר הרע, בראתי לו תורה תבלין",
+      "who": "Chazal",
+      "source": "Kiddushin 30b"
+    },
+    {
+      "topic": "Derech halimud",
+      "en": "One who reviews his learning a hundred times is not like one who reviews it a hundred and one times.",
+      "he": "אינו דומה שונה פרקו מאה פעמים לשונה פרקו מאה ואחד",
+      "who": "Bar Hei Hei",
+      "source": "Chagigah 9b"
+    },
+    {
+      "topic": "Derech halimud",
+      "en": "I learned much from my teachers, more from my friends, and most of all from my students.",
+      "he": "הרבה למדתי מרבותי, ומחבירי יותר מרבותי, ומתלמידי יותר מכולן",
+      "who": "Rabbi Chanina",
+      "source": "Taanis 7a"
+    },
+    {
+      "topic": "Growth",
+      "en": "A tzaddik falls seven times, and rises.",
+      "he": "כי שבע יפול צדיק וקם",
+      "who": "Shlomo HaMelech",
+      "source": "Mishlei 24:16"
+    }
+  ],
+  "tools": [
+    {
+      "title": "Seforim libraries",
+      "items": [
+        {
+          "name": "Sefaria",
+          "desc": "Classic texts in Hebrew and English, with links between sources",
+          "url": "https://www.sefaria.org",
+          "icon": "book"
+        },
+        {
+          "name": "HebrewBooks",
+          "desc": "Free scans of tens of thousands of seforim",
+          "url": "https://hebrewbooks.org",
+          "icon": "library"
+        },
+        {
+          "name": "Otzar HaChochma",
+          "desc": "The largest digital library of seforim (subscription)",
+          "url": "https://www.otzar.org/otzaren/indexeng.asp",
+          "icon": "library"
+        },
+        {
+          "name": "AlHaTorah",
+          "desc": "Mikraos Gedolos with the meforshim side by side",
+          "url": "https://alhatorah.org",
+          "icon": "book"
+        },
+        {
+          "name": "Morfix dictionary",
+          "desc": "Hebrew–English dictionary for hard words",
+          "url": "https://www.morfix.co.il",
+          "icon": "dict"
+        },
+        {
+          "name": "Halachipedia",
+          "desc": "Searchable halacha summaries with their sources",
+          "url": "https://halachipedia.com",
+          "icon": "search"
+        }
+      ]
+    },
+    {
+      "title": "Kashrus",
+      "items": [
+        {
+          "name": "OU Kosher",
+          "desc": "Product search, kosher alerts and halacha guides",
+          "url": "https://oukosher.org",
+          "icon": "shield"
+        },
+        {
+          "name": "Star-K",
+          "desc": "Kashrus Q&A, appliance and Shabbos mode guides, travel",
+          "url": "https://www.star-k.org",
+          "icon": "shield"
+        },
+        {
+          "name": "OK Kosher",
+          "desc": "Certified products, alerts and kashrus articles",
+          "url": "https://www.ok.org",
+          "icon": "shield"
+        },
+        {
+          "name": "cRc",
+          "desc": "Ask the cRc: products, medicines and lists",
+          "url": "https://askcrc.org",
+          "icon": "shield"
+        },
+        {
+          "name": "Kof-K",
+          "desc": "Product search and kosher alerts",
+          "url": "https://www.kof-k.org",
+          "icon": "shield"
+        },
+        {
+          "name": "COR (Toronto)",
+          "desc": "Products, establishments and alerts in Canada",
+          "url": "https://www.cor.ca",
+          "icon": "shield"
+        },
+        {
+          "name": "MK (Montreal)",
+          "desc": "Kosher products and alerts in Canada",
+          "url": "https://www.mk.ca",
+          "icon": "shield"
+        },
+        {
+          "name": "KLBD (London)",
+          "desc": "Kosher products and the KLBD kosher guide",
+          "url": "https://www.klbdkosher.org",
+          "icon": "shield"
+        }
+      ]
+    },
+    {
+      "title": "Calendar & zmanim",
+      "items": [
+        {
+          "name": "Hebcal Jewish calendar",
+          "desc": "Yomim tovim, fast days, parshiyos and candle lighting for any year",
+          "url": "https://www.hebcal.com/hebcal",
+          "icon": "calendar"
+        },
+        {
+          "name": "Hebcal date converter",
+          "desc": "Convert any date between the English and Hebrew calendars",
+          "url": "https://www.hebcal.com/converter",
+          "icon": "calendar"
+        },
+        {
+          "name": "Yahrzeit calculator",
+          "desc": "Yahrzeit and birthday dates for years ahead",
+          "url": "https://www.hebcal.com/yahrzeit",
+          "icon": "candle"
+        },
+        {
+          "name": "MyZmanim",
+          "desc": "Detailed zmanim for any place and date",
+          "url": "https://www.myzmanim.com",
+          "icon": "sun"
+        }
+      ]
+    },
+    {
+      "title": "Davening & learning together",
+      "items": [
+        {
+          "name": "GoDaven",
+          "desc": "Find a minyan wherever you are",
+          "url": "https://www.godaven.com",
+          "icon": "pin"
+        },
+        {
+          "name": "Partners in Torah",
+          "desc": "Get matched with a free chavrusa",
+          "url": "https://www.partnersintorah.org",
+          "icon": "people"
+        },
+        {
+          "name": "AllDaf",
+          "desc": "Shiurim on every daf from many maggidei shiur",
+          "url": "https://alldaf.org",
+          "icon": "play"
+        },
+        {
+          "name": "Kollel Iyun Hadaf",
+          "desc": "Daf Yomi charts, review questions and insights",
+          "url": "https://dafyomi.co.il",
+          "icon": "chart"
+        },
+        {
+          "name": "Kol Halashon",
+          "desc": "Shiurim by phone and online in three languages",
+          "url": "https://www.kolhalashon.com",
+          "icon": "phone"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "shteig",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shteig: shiurim, podcasts, music, seforim and paths to grow, updated every hour.",
+  "scripts": {
+    "update": "node scripts/update.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@hebcal/core": "^6.17.1",
+    "@hebcal/learning": "^6.13.2",
+    "@hebcal/leyning": "^10.1.1",
+    "fast-xml-parser": "4.5.3"
+  }
+}
