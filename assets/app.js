@@ -606,7 +606,20 @@
   $('rclear').onclick = () => { $('q').value = ''; search(''); };
 
   /* ---------- load + refresh ---------- */
+  // hide any video listed in hideVideos (sources.json), everywhere on the page
+  function applyHidden() {
+    const L = cfg.hideVideos || []; if (!L.length) return;
+    const ids = new Set(), words = [];
+    for (const raw of L) { const t = String(raw).trim(); if (!t) continue; const m = /(?:v=|youtu\.be\/|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/.exec(t); if (m) ids.add(m[1]); else if (/^[\w-]{11}$/.test(t)) ids.add(t); else words.push(t.toLowerCase()); }
+    const hid = (v) => v && (ids.has(v.id) || words.some((w) => `${v.title || ''} ${v.speaker || ''}`.toLowerCase().includes(w)));
+    data.videos = (data.videos || []).filter((v) => !hid(v));
+    if (cfg.featured) for (const k of ['talks', 'songs']) if (Array.isArray(cfg.featured[k])) cfg.featured[k] = cfg.featured[k].filter((v) => !hid(v));
+    if (cfg.torahanytime && Array.isArray(cfg.torahanytime.best)) cfg.torahanytime.best = cfg.torahanytime.best.filter((v) => !hid(v));
+    if (cfg.biderman && Array.isArray(cfg.biderman.fallback)) cfg.biderman.fallback = cfg.biderman.fallback.filter((v) => !hid(v));
+  }
+
   function renderAll() {
+    applyHidden();
     SHOWN.clear(); chrome(); acct(); hero(); biderman(); learning(); shiurim(); podcasts(); printSection(); music(); inspiration(); hebrew(); seforim(); paths(); toolLinks(); directory(); mine(); zmanim(); hebDate(); tPaint(); strips(); apPaint(); watchVideos();
     if ($('q').value) search($('q').value);
     seen = new Set([...data.videos.map((v) => v.id), ...data.articles.map((a) => a.link), ...data.episodes.map((e) => e.audio)]);

@@ -140,6 +140,7 @@ async function main() {
     }
   })).flat();
 
+  const isHidden = hiddenMatcher(cfg.hideVideos);
   // 2) YouTube channels (public channel feeds, no API key needed)
   const videos = (await pool(cfg.youtube, 6, async (ch) => {
     const key = 'yt:' + ch.id;
@@ -151,7 +152,7 @@ async function main() {
         const m = /^(.*?)\s+-\s+((?:R\.|Rabbi|Rav|Rebbetzin|Mrs\.|Dr\.|Mr\.)\s*[^-]+?)\s+-\s+TorahAnytime(?:\.com)?\s*$/i.exec(x.title);
         if (m) { title = m[1]; speaker = m[2].replace(/^R\.\s*/, "R' "); }
         return { key, id: x.videoId, title, speaker, published: x.published, channel: ch.name, section: ch.section, summary: x.summary.slice(0, 180) };
-      });
+      }).filter((v) => !isHidden(v));
       status.push({ key, kind: 'youtube', name: ch.name, ok: true, count: out.length }); log(true, 'youtube', ch.name, `${out.length} videos`);
       return out;
     } catch (e) {
@@ -374,3 +375,14 @@ function buildLearning() {
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
+
+// Videos the site owner chose to hide: a YouTube link, an 11-character video id, or words from the title
+function hiddenMatcher(list) {
+  const ids = new Set(), words = [];
+  for (const raw of list || []) {
+    const s = String(raw).trim(); if (!s) continue;
+    const m = /(?:v=|youtu\.be\/|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/.exec(s);
+    if (m) ids.add(m[1]); else if (/^[\w-]{11}$/.test(s)) ids.add(s); else words.push(s.toLowerCase());
+  }
+  return (v) => ids.has(v.id) || words.some((w) => `${v.title || ''} ${v.speaker || ''}`.toLowerCase().includes(w));
+}

@@ -118,6 +118,11 @@ FAIL store    Feldheim                             HTTP 404 (shown as a link)
 - **Today's step** tips and the **Paths to Grow** cards are also in this file.
 - **Learning Tools links:** edit `tools`. Each group has a `title` and `items` (name, url, short description, icon). Groups: Seforim libraries, Kashrus, Calendar & zmanim, Davening & learning together.
 
+## Hiding a video
+
+- Open `config/sources.json` on GitHub, click the pencil, and put the video's YouTube link (or a few words from its title) between quotes in `"hideVideos": []` near the top, e.g. `"hideVideos": ["https://www.youtube.com/watch?v=XXXXXXXXXXX"]`. Separate several with commas. Commit.
+- The video disappears from every section right away, and the hourly update stops collecting it.
+
 ## Featured: Reb Elimelech Biderman
 
 - The dark featured section near the top ("R' Biderman" in the menu) shows his newest clips from his YouTube channel (@RebMeilichBiderman), with the newest one large, plus this week's Torah Wellsprings and links to his TorahAnytime pages.
