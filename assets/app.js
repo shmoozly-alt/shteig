@@ -118,7 +118,7 @@
 
   /* ---------- video strips between sections ---------- */
   function strips() {
-    const all = data.videos.filter((v) => vidOk(v.id) && v.section !== 'music');
+    const all = data.videos.filter((v) => vidOk(v.id) && v.section !== 'music' && v.section !== 'biderman');
     const extra = [...(cfg.featured?.talks || []).map((t) => ({ ...t, channel: t.speaker })), ...((cfg.torahanytime || {}).best || []).map((v) => ({ ...v, channel: 'TorahAnytime' }))];
     const plan = [['watch1', ['inspiration', 'shiurim', 'hebrew']], ['watch2', ['shiurim', 'inspiration', 'hebrew']], ['watch3', ['inspiration', 'hebrew', 'shiurim']]];
     const used = new Set();
@@ -327,6 +327,24 @@
       : cfg.sites.filter((s) => s.section === 'inspiration').map((s) => `<a class="acard" href="${esc(safe(s.url))}" target="_blank" rel="noopener"><span class="img noimg"><span>${esc(s.name)}</span></span><span class="body"><h3>${esc(s.name)}</h3><p>${esc(s.desc)}</p></span></a>`).join('');
     const talks = [...data.videos.filter((v) => v.section === 'inspiration').slice(0, 8), ...cfg.featured.talks.map((t) => ({ ...t, channel: t.speaker }))];
     $('talks').innerHTML = talks.map(vcard).join('');
+  }
+
+  function biderman() {
+    const B = cfg.biderman || { fallback: [], links: [] };
+    let clips = data.videos.filter((v) => v.section === 'biderman' && vidOk(v.id));
+    if (!clips.length) clips = B.fallback.map((v) => ({ ...v, channel: 'Reb Elimelech Biderman' }));
+    const [top, ...rest] = clips;
+    const show = (v, play) => {
+      $('bidplayer').innerHTML = play ? frame(v.id) : facade(v.id, v.title, true);
+      $('bidtitle').textContent = v.title;
+      $('bidmeta').innerHTML = `<b>Reb Elimelech Biderman</b>${when(v.published)}`;
+    };
+    if (top) show(top, false);
+    $('bidrail').innerHTML = rest.slice(0, 10).map((v) => `<div class="vcard"><div class="vwrap">${facade(v.id, v.title)}</div><h3 dir="auto">${esc(v.title)}</h3><div class="meta">${when(v.published)}</div></div>`).join('');
+    const tw = (cfg.print?.featured || []).find((f) => f.kind === 'wellsprings');
+    const iss = ((data.print || []).find((x) => tw && x.name === tw.name) || {}).issues || [];
+    $('bidtw').innerHTML = tw ? `<a class="bid-twcard" href="${esc(safe(iss[0]?.url || tw.archive))}" target="_blank" rel="noopener"><span class="bid-twc" lang="he" dir="rtl">באר הפרשה</span><span><b>Torah Wellsprings</b><span dir="auto">${esc(iss[0]?.title || 'This week\'s issue')}</span></span><span class="go">Read →</span></a>` : '';
+    $('bidlinks').innerHTML = B.links.map((l) => `<a href="${esc(safe(l.url))}" target="_blank" rel="noopener" dir="auto">${esc(l.name)}</a>`).join('');
   }
 
   function hebrew() {
@@ -557,7 +575,7 @@
   if (window.Shteig) window.Shteig.onChange(() => { syncMarks(); mine(); acct(); learning(); zmanim(); tPaint(); });
 
   function chrome() {
-    $('nav').innerHTML = cfg.sections.filter((s) => s.nav !== false).map((s) => `<a href="#${esc(s.id)}">${esc(s.nav || s.name)}</a>`).join('');
+    $('nav').innerHTML = cfg.sections.filter((s) => s.nav !== false).map((s) => `<a href="#${esc(s.id)}">${esc(s.nav || s.name)}</a>`).join('') + '<a class="nav-kids" href="kids.html">4Kids</a>';
     $('fcols').innerHTML = cfg.sections.filter((s) => s.nav !== false).map((s) => `<div><h4>${esc(s.name)}</h4><a href="#${esc(s.id)}">${esc(s.blurb)}</a></div>`).join('');
     $('updated').textContent = '';
   }
@@ -589,7 +607,7 @@
 
   /* ---------- load + refresh ---------- */
   function renderAll() {
-    SHOWN.clear(); chrome(); acct(); hero(); learning(); shiurim(); podcasts(); printSection(); music(); inspiration(); hebrew(); seforim(); paths(); toolLinks(); directory(); mine(); zmanim(); hebDate(); tPaint(); strips(); apPaint(); watchVideos();
+    SHOWN.clear(); chrome(); acct(); hero(); biderman(); learning(); shiurim(); podcasts(); printSection(); music(); inspiration(); hebrew(); seforim(); paths(); toolLinks(); directory(); mine(); zmanim(); hebDate(); tPaint(); strips(); apPaint(); watchVideos();
     if ($('q').value) search($('q').value);
     seen = new Set([...data.videos.map((v) => v.id), ...data.articles.map((a) => a.link), ...data.episodes.map((e) => e.audio)]);
   }

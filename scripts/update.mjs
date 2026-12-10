@@ -268,8 +268,30 @@ async function main() {
   try { today = buildLearning(); log(true, 'learning', 'Daily learning schedules', `${Object.keys(today.days).length} days`); }
   catch (e) { log(false, 'learning', 'Daily learning schedules', e.message); }
 
+  // 7) Shteig4Kids: newest episodes of the Weekly Parsha Story playlist, matched to their parsha
+  let kids = prev.kids || { found: {} };
+  const ps = cfg.kids?.parshaStory;
+  if (ps?.playlist) {
+    try {
+      const { body, url } = await get(YT.replace('channel_id=', 'playlist_id=') + ps.playlist);
+      const items = parseFeed(body, url) || [];
+      const norm = (t) => String(t).toLowerCase().replace(/[^a-z]/g, '').replace(/ei/g, 'e').replace(/th/g, 't').replace(/(.)\1/g, '$1');
+      const found = { ...(kids.found || {}) };
+      for (const x of items) {
+        const m = /^Para?sh[ai]?t?\s+(.+?)\s*:/i.exec(x.title);
+        if (!m || !x.videoId || /\/shorts\//.test(x.link)) continue;
+        const first = norm(m[1].split(/\s*-\s*/)[0]);
+        const hit = cfg.kids.parshiyos.find((p) => p.keys.some((k) => norm(k) === first) || norm(p.en.split(' · ')[0]) === first);
+        if (hit) found[hit.keys[0]] = { id: x.videoId, published: x.published };
+      }
+      kids = { found };
+      log(true, 'kids', ps.name, `${items.length} in feed`);
+    } catch (e) { log(false, 'kids', ps.name, e.message); }
+  }
+
   const byDate = (a, b) => String(b.published).localeCompare(String(a.published));
   const out = {
+    kids,
     generated: new Date().toISOString(),
     today,
     articles: articles.sort(byDate).slice(0, 300),

@@ -487,3 +487,50 @@ h1{letter-spacing:-.03em}
 .fine+.fine{border-top:0;padding-top:10px}
 .vstrip{scroll-margin-top:64px}
 @media(max-width:760px){.band,.vstrip{scroll-margin-top:104px}}
+
+/* ---------- Shteig4Kids graphic ---------- */
+.nav a.nav-kids{font-weight:700;color:#fff;background:linear-gradient(90deg,#23a86a,#f47a2c 35%,#7c55f0 65%,#2f8fe6);margin-left:4px}
+.nav a.nav-kids:hover{color:#fff;filter:brightness(1.08)}
+.kidsband{padding-block:0 clamp(28px,4vw,48px)}
+.kidscard{position:relative;display:grid;align-items:center;gap:10px;overflow:hidden;border-radius:22px;background:linear-gradient(180deg,#bfe6ff 0%,#e9f6ff 60%,#fff3d6 100%);color:#1e2246;padding:clamp(22px,3vw,36px) clamp(20px,3vw,40px) 0;box-shadow:0 1px 2px rgba(22,18,58,.08);transition:transform .18s,box-shadow .18s}
+.kidscard:hover{transform:translateY(-2px);box-shadow:0 16px 34px -16px rgba(40,30,120,.45)}
+@media(min-width:860px){.kidscard{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);padding-bottom:0}.kc-text{padding-bottom:clamp(24px,3vw,36px)}}
+.kc-text{display:flex;flex-direction:column;gap:10px;align-items:flex-start;font-family:Nunito,Rubik,Verdana,serif}
+.kc-logo{display:flex;align-items:center;gap:10px;font:900 30px/1 Nunito,Rubik,Verdana,serif;letter-spacing:-.02em}
+.kc-logo img{border-radius:12px}
+.kc-logo b{font-weight:900;background:linear-gradient(90deg,#23a86a,#f47a2c 30%,#7c55f0 55%,#2f8fe6 78%,#ec4f74);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kc-h{font:900 clamp(24px,2.8vw,34px)/1.1 Nunito,Rubik,Verdana,serif;letter-spacing:-.02em}
+.kc-p{font-size:17px;color:#46506f;max-width:30em}
+.kc-btn{margin-top:4px;border-radius:99px;background:#f47a2c;color:#fff;font:900 17px Nunito,Verdana,serif;padding:11px 22px;box-shadow:0 4px 0 #c85d18}
+.kc-art{display:block;width:100%;height:auto;align-self:end}
+
+/* ---------- Featured: Reb Elimelech Biderman ---------- */
+.bid{background:linear-gradient(180deg,#1b1640 0%,#241c52 100%);color:#f4f1ff;border-bottom:1px solid #2f2766}
+.bid-top{display:grid;gap:clamp(20px,3vw,44px);align-items:start}
+@media(min-width:900px){.bid-top{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}}
+.bid-kick{display:inline-block;font:700 12.5px Rubik,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#1b1640;background:var(--gold);border-radius:99px;padding:5px 12px}
+.bid h2{font:800 clamp(34px,4.4vw,54px)/1 Rubik,sans-serif;letter-spacing:-.03em;margin:14px 0 6px;color:#fff}
+.bid-he{font:700 clamp(20px,2.2vw,26px)/1.3 Heebo,Rubik,sans-serif;color:#e6cf9c;margin:0 0 12px}
+.bid-lede{font-size:17px;color:#cbc5ee;max-width:30em;margin:0 0 20px}
+.bid-twcard{display:flex;align-items:center;gap:14px;background:#2d2566;border:1px solid #40378a;border-radius:12px;padding:12px 14px;margin-bottom:16px;transition:border-color .18s,transform .18s}
+.bid-twcard:hover{border-color:var(--gold);transform:translateY(-1px)}
+.bid-twc{flex:none;display:grid;place-items:center;width:52px;height:66px;border-radius:6px;background:#2d5f8a;color:#fff;font:700 13px/1.15 Heebo,sans-serif;text-align:center;padding:4px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.18)}
+.bid-twcard b{display:block;color:#fff;font:700 16px Rubik,sans-serif}
+.bid-twcard span span{display:block;color:#cbc5ee;font-size:14px}
+.bid-twcard .go{margin-left:auto;color:var(--gold);font:700 14px Rubik,sans-serif;white-space:nowrap}
+.bid-links{display:flex;flex-wrap:wrap;gap:8px}
+.bid-links a{border:1px solid #4a4192;border-radius:99px;padding:7px 13px;font:500 14px Rubik,sans-serif;color:#e9e5ff}
+.bid-links a:hover{border-color:var(--gold);color:#fff}
+.bid-player{border-radius:12px;overflow:hidden;box-shadow:0 22px 50px -22px rgba(0,0,0,.85)}
+.bid-title{font:700 clamp(19px,2vw,23px)/1.25 Rubik,sans-serif;margin:14px 0 4px;color:#fff}
+.bid .meta{color:#b9b2e0}.bid .meta b{color:#e6cf9c}
+.bid-sub{font:700 20px Rubik,sans-serif;color:#fff;margin:34px 0 14px}
+.bid-rail .vcard h3{color:#fff}
+.bid-rail .vid{border-radius:10px}
+@media(max-width:899px){
+  .bid-top{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .bid-text{display:contents}
+  .bid-kick{align-self:flex-start}
+  .bid-main{order:1;margin-bottom:22px}
+  .bid-tw,.bid-links{order:2}
+}

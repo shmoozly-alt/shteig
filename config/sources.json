@@ -8,6 +8,13 @@
       "nav": false
     },
     {
+      "id": "biderman",
+      "name": "Reb Elimelech Biderman",
+      "he": "הרב אלימלך בידרמן",
+      "blurb": "Chizuk and emunah from the author of Torah Wellsprings",
+      "nav": "R' Biderman"
+    },
+    {
       "id": "shiurim",
       "name": "Shiurim",
       "he": "שיעורים",
@@ -264,6 +271,12 @@
     }
   ],
   "youtube": [
+    {
+      "name": "Reb Elimelech Biderman",
+      "id": "UCpTqJWEHktaGDxKZSIQj4Hw",
+      "section": "biderman",
+      "handle": "@RebMeilichBiderman"
+    },
     {
       "name": "TorahAnytime",
       "id": "UC7BFmSXP4mHMNSvWUaqg2uQ",
@@ -1543,5 +1556,623 @@
         }
       ]
     }
-  ]
+  ],
+  "kids": {
+    "parshaStory": {
+      "name": "The Weekly Parsha Story",
+      "by": "Hidabroot",
+      "playlist": "PLcmpd_l0Ylu5HO8RHc2kMWk8VixRCvhQR",
+      "playlistUrl": "https://www.youtube.com/playlist?list=PLcmpd_l0Ylu5HO8RHc2kMWk8VixRCvhQR",
+      "torahanytime": "https://torahanytime.com/series/795"
+    },
+    "books": [
+      {
+        "en": "Bereishis",
+        "he": "בראשית"
+      },
+      {
+        "en": "Shemos",
+        "he": "שמות"
+      },
+      {
+        "en": "Vayikra",
+        "he": "ויקרא"
+      },
+      {
+        "en": "Bamidbar",
+        "he": "במדבר"
+      },
+      {
+        "en": "Devarim",
+        "he": "דברים"
+      }
+    ],
+    "parshiyos": [
+      {
+        "en": "Bereishis",
+        "he": "בראשית",
+        "keys": [
+          "Bereshit"
+        ],
+        "book": "Bereishis",
+        "id": null
+      },
+      {
+        "en": "Noach",
+        "he": "נח",
+        "keys": [
+          "Noach"
+        ],
+        "book": "Bereishis",
+        "id": null
+      },
+      {
+        "en": "Lech Lecha",
+        "he": "לך לך",
+        "keys": [
+          "Lech-Lecha"
+        ],
+        "book": "Bereishis",
+        "id": null
+      },
+      {
+        "en": "Vayeira",
+        "he": "וירא",
+        "keys": [
+          "Vayera"
+        ],
+        "book": "Bereishis",
+        "id": null
+      },
+      {
+        "en": "Chayei Sarah",
+        "he": "חיי שרה",
+        "keys": [
+          "Chayei Sara"
+        ],
+        "book": "Bereishis",
+        "id": "6oepK03tPR8"
+      },
+      {
+        "en": "Toldos",
+        "he": "תולדות",
+        "keys": [
+          "Toldot"
+        ],
+        "book": "Bereishis",
+        "id": "UgchkgcTIDg"
+      },
+      {
+        "en": "Vayeitzei",
+        "he": "ויצא",
+        "keys": [
+          "Vayetzei"
+        ],
+        "book": "Bereishis",
+        "id": null
+      },
+      {
+        "en": "Vayishlach",
+        "he": "וישלח",
+        "keys": [
+          "Vayishlach"
+        ],
+        "book": "Bereishis",
+        "id": "TzJxLKdTYtk"
+      },
+      {
+        "en": "Vayeishev",
+        "he": "וישב",
+        "keys": [
+          "Vayeshev"
+        ],
+        "book": "Bereishis",
+        "id": "CkytLNWtDsY"
+      },
+      {
+        "en": "Mikeitz",
+        "he": "מקץ",
+        "keys": [
+          "Miketz"
+        ],
+        "book": "Bereishis",
+        "id": "Wq9FdxIYn24"
+      },
+      {
+        "en": "Vayigash",
+        "he": "ויגש",
+        "keys": [
+          "Vayigash"
+        ],
+        "book": "Bereishis",
+        "id": "e0qojpGJkjk"
+      },
+      {
+        "en": "Vayechi",
+        "he": "ויחי",
+        "keys": [
+          "Vayechi"
+        ],
+        "book": "Bereishis",
+        "id": "J5f-Q8BpVpg"
+      },
+      {
+        "en": "Shemos",
+        "he": "שמות",
+        "keys": [
+          "Shemot"
+        ],
+        "book": "Shemos",
+        "id": "wHbRgaGPDUw"
+      },
+      {
+        "en": "Va'eira",
+        "he": "וארא",
+        "keys": [
+          "Vaera"
+        ],
+        "book": "Shemos",
+        "id": "RDvfpAGGQ-E"
+      },
+      {
+        "en": "Bo",
+        "he": "בא",
+        "keys": [
+          "Bo"
+        ],
+        "book": "Shemos",
+        "id": "HqLz_0dg5H0"
+      },
+      {
+        "en": "Beshalach",
+        "he": "בשלח",
+        "keys": [
+          "Beshalach"
+        ],
+        "book": "Shemos",
+        "id": "KVYXmXjx78c"
+      },
+      {
+        "en": "Yisro",
+        "he": "יתרו",
+        "keys": [
+          "Yitro"
+        ],
+        "book": "Shemos",
+        "id": "RbONhZmSrL4"
+      },
+      {
+        "en": "Mishpatim",
+        "he": "משפטים",
+        "keys": [
+          "Mishpatim"
+        ],
+        "book": "Shemos",
+        "id": "kmlDBSuzM1Q"
+      },
+      {
+        "en": "Terumah",
+        "he": "תרומה",
+        "keys": [
+          "Terumah"
+        ],
+        "book": "Shemos",
+        "id": "Z-t5_ox9d9U"
+      },
+      {
+        "en": "Tetzaveh",
+        "he": "תצוה",
+        "keys": [
+          "Tetzaveh"
+        ],
+        "book": "Shemos",
+        "id": "TfwW8PxRYNM"
+      },
+      {
+        "en": "Ki Sisa",
+        "he": "כי תשא",
+        "keys": [
+          "Ki Tisa"
+        ],
+        "book": "Shemos",
+        "id": "WPcmjsKbdq0"
+      },
+      {
+        "en": "Vayakhel",
+        "he": "ויקהל",
+        "keys": [
+          "Vayakhel"
+        ],
+        "book": "Shemos",
+        "id": "I8P4_gr22sc"
+      },
+      {
+        "en": "Pekudei",
+        "he": "פקודי",
+        "keys": [
+          "Pekudei"
+        ],
+        "book": "Shemos",
+        "id": "0Z1EltyBUAM"
+      },
+      {
+        "en": "Vayikra",
+        "he": "ויקרא",
+        "keys": [
+          "Vayikra"
+        ],
+        "book": "Vayikra",
+        "id": "T31DiKozWbg"
+      },
+      {
+        "en": "Tzav",
+        "he": "צו",
+        "keys": [
+          "Tzav"
+        ],
+        "book": "Vayikra",
+        "id": "dDzf7bYKBb0"
+      },
+      {
+        "en": "Shemini",
+        "he": "שמיני",
+        "keys": [
+          "Shmini"
+        ],
+        "book": "Vayikra",
+        "id": "6Izd9jyTaRE"
+      },
+      {
+        "en": "Tazria · Metzora",
+        "he": "תזריע · מצורע",
+        "keys": [
+          "Tazria",
+          "Metzora"
+        ],
+        "book": "Vayikra",
+        "id": "1XsUTHdlK2Y"
+      },
+      {
+        "en": "Acharei Mos · Kedoshim",
+        "he": "אחרי מות · קדושים",
+        "keys": [
+          "Achrei Mot",
+          "Kedoshim"
+        ],
+        "book": "Vayikra",
+        "id": "YWixwbIOjF0"
+      },
+      {
+        "en": "Emor",
+        "he": "אמור",
+        "keys": [
+          "Emor"
+        ],
+        "book": "Vayikra",
+        "id": null
+      },
+      {
+        "en": "Behar · Bechukosai",
+        "he": "בהר · בחוקותי",
+        "keys": [
+          "Behar",
+          "Bechukotai"
+        ],
+        "book": "Vayikra",
+        "id": "1MZPeAsviYI"
+      },
+      {
+        "en": "Bamidbar",
+        "he": "במדבר",
+        "keys": [
+          "Bamidbar"
+        ],
+        "book": "Bamidbar",
+        "id": "EWpjnLMbTfA"
+      },
+      {
+        "en": "Nasso",
+        "he": "נשא",
+        "keys": [
+          "Nasso"
+        ],
+        "book": "Bamidbar",
+        "id": "Smll3-CCBAY"
+      },
+      {
+        "en": "Beha'aloscha",
+        "he": "בהעלותך",
+        "keys": [
+          "Beha'alotcha"
+        ],
+        "book": "Bamidbar",
+        "id": "FGwJ6ZrtqJc"
+      },
+      {
+        "en": "Shelach",
+        "he": "שלח",
+        "keys": [
+          "Sh'lach"
+        ],
+        "book": "Bamidbar",
+        "id": "AEtqkqPEAIU"
+      },
+      {
+        "en": "Korach",
+        "he": "קרח",
+        "keys": [
+          "Korach"
+        ],
+        "book": "Bamidbar",
+        "id": "uk4-9oYzRBo"
+      },
+      {
+        "en": "Chukas",
+        "he": "חקת",
+        "keys": [
+          "Chukat"
+        ],
+        "book": "Bamidbar",
+        "id": "KnulikW7d3A"
+      },
+      {
+        "en": "Balak",
+        "he": "בלק",
+        "keys": [
+          "Balak"
+        ],
+        "book": "Bamidbar",
+        "id": "0ZDZPHvHffM"
+      },
+      {
+        "en": "Pinchas",
+        "he": "פינחס",
+        "keys": [
+          "Pinchas"
+        ],
+        "book": "Bamidbar",
+        "id": "ddQnZET2aQ4"
+      },
+      {
+        "en": "Matos · Masei",
+        "he": "מטות · מסעי",
+        "keys": [
+          "Matot",
+          "Masei"
+        ],
+        "book": "Bamidbar",
+        "id": "o7f7GyyvC2k"
+      },
+      {
+        "en": "Devarim",
+        "he": "דברים",
+        "keys": [
+          "Devarim"
+        ],
+        "book": "Devarim",
+        "id": "xtoz0AdQw9w"
+      },
+      {
+        "en": "Va'eschanan",
+        "he": "ואתחנן",
+        "keys": [
+          "Vaetchanan"
+        ],
+        "book": "Devarim",
+        "id": "4YA5hxC4wB4"
+      },
+      {
+        "en": "Eikev",
+        "he": "עקב",
+        "keys": [
+          "Eikev"
+        ],
+        "book": "Devarim",
+        "id": "qCr3OXdLXAk"
+      },
+      {
+        "en": "Re'eh",
+        "he": "ראה",
+        "keys": [
+          "Re'eh"
+        ],
+        "book": "Devarim",
+        "id": "TJo4Vcx8y4A"
+      },
+      {
+        "en": "Shoftim",
+        "he": "שופטים",
+        "keys": [
+          "Shoftim"
+        ],
+        "book": "Devarim",
+        "id": "VBhQRp_pWxk"
+      },
+      {
+        "en": "Ki Seitzei",
+        "he": "כי תצא",
+        "keys": [
+          "Ki Teitzei"
+        ],
+        "book": "Devarim",
+        "id": "nvJVAVhHVsg"
+      },
+      {
+        "en": "Ki Savo",
+        "he": "כי תבוא",
+        "keys": [
+          "Ki Tavo"
+        ],
+        "book": "Devarim",
+        "id": "Ccwsa9uOII8"
+      },
+      {
+        "en": "Nitzavim",
+        "he": "נצבים",
+        "keys": [
+          "Nitzavim"
+        ],
+        "book": "Devarim",
+        "id": "QjJpmWt1Ico"
+      },
+      {
+        "en": "Vayeilech",
+        "he": "וילך",
+        "keys": [
+          "Vayeilech"
+        ],
+        "book": "Devarim",
+        "id": "Vt4Qw09y0ag"
+      },
+      {
+        "en": "Haazinu",
+        "he": "האזינו",
+        "keys": [
+          "Ha'azinu"
+        ],
+        "book": "Devarim",
+        "id": "e79CBdHFzn8"
+      },
+      {
+        "en": "Vezos Habracha",
+        "he": "וזאת הברכה",
+        "keys": [
+          "Vezot Haberakhah"
+        ],
+        "book": "Devarim",
+        "id": "3ahxtfCKnRA"
+      }
+    ],
+    "storytime": [
+      {
+        "title": "Parsha News: Parshas Mikeitz",
+        "speaker": "StoryAnytime Parsha News",
+        "url": "https://www.torahanytime.com/lectures/415847",
+        "tag": "This week",
+        "parsha": "Miketz"
+      },
+      {
+        "title": "Parsha News: Parshas Vayigash",
+        "speaker": "StoryAnytime Parsha News",
+        "url": "https://www.torahanytime.com/lectures/417198",
+        "tag": "Next week",
+        "parsha": "Vayigash"
+      },
+      {
+        "title": "Parsha News: Chanukah Edition",
+        "speaker": "StoryAnytime Parsha News",
+        "url": "https://www.torahanytime.com/lectures/415328",
+        "tag": "Chanukah",
+        "when": "Chanukah"
+      },
+      {
+        "title": "Cory's Shearwaters and the Lights of Chanukah",
+        "speaker": "R' Fischel Schachter",
+        "url": "https://torahanytime.com/lectures/496376",
+        "tag": "Chanukah",
+        "when": "Chanukah"
+      },
+      {
+        "title": "One Day at a Time, a story for kids of all ages",
+        "speaker": "R' Shlomo Horwitz",
+        "url": "https://torahanytime.com/lectures/317553",
+        "tag": "Story"
+      },
+      {
+        "title": "Nakdimon and the Rain",
+        "speaker": "R' Shlomo Horwitz",
+        "url": "https://torahanytime.com/lectures/315724",
+        "tag": "Story"
+      },
+      {
+        "title": "Kids Corner: Stories About Ein Od Milvado",
+        "speaker": "R' Maimon Elbaz",
+        "url": "https://torahanytime.com/lectures/25713",
+        "tag": "Emunah"
+      },
+      {
+        "title": "Kids Corner: Rav Shalom Schwadron's Story About Running After Chesed",
+        "speaker": "R' Maimon Elbaz",
+        "url": "https://torahanytime.com/lectures/25125",
+        "tag": "Chesed"
+      },
+      {
+        "title": "Parsha Power for Kids: Making a Kiddush Hashem",
+        "speaker": "R' Dovid Eisenberg",
+        "url": "https://torahanytime.com/lectures/330243",
+        "tag": "Middos"
+      },
+      {
+        "title": "Parashat Vayeshev for Kids",
+        "speaker": "R' Mordechai McKenney",
+        "url": "https://torahanytime.com/lectures/216984",
+        "tag": "Parsha",
+        "parsha": "Vayeshev"
+      }
+    ],
+    "more": [
+      {
+        "name": "StoryAnytime Kids",
+        "desc": "More than 4,000 stories and shiurim for kids on TorahAnytime",
+        "url": "https://torahanytime.com/kids"
+      },
+      {
+        "name": "StoryAnytime Parsha News",
+        "desc": "A kids' news show on each week's parsha",
+        "url": "https://www.torahanytime.com/series/859"
+      },
+      {
+        "name": "Stories for kids of all ages",
+        "desc": "R' Shlomo Horwitz's story series",
+        "url": "https://torahanytime.com/series/727"
+      },
+      {
+        "name": "The Weekly Parsha Story",
+        "desc": "The whole Hidabroot series on TorahAnytime",
+        "url": "https://torahanytime.com/series/795"
+      }
+    ]
+  },
+  "biderman": {
+    "fallback": [
+      {
+        "id": "rCYP14iPaJI",
+        "title": "One Little Light"
+      },
+      {
+        "id": "SGYJfuY2Tkk",
+        "title": "One Day in Hashem's Safe"
+      },
+      {
+        "id": "_EUBvUKFFes",
+        "title": "How to Become Rich"
+      },
+      {
+        "id": "CkkIgEc4BLw",
+        "title": "Parshas Beshalach"
+      },
+      {
+        "id": "GIR_3tVEXXM",
+        "title": "The Tremendous Merit of Guarding Your Eyes"
+      }
+    ],
+    "links": [
+      {
+        "name": "YouTube channel",
+        "url": "https://www.youtube.com/@RebMeilichBiderman"
+      },
+      {
+        "name": "Clips on TorahAnytime",
+        "url": "https://torahanytime.com/speakers/1459"
+      },
+      {
+        "name": "English shiurim",
+        "url": "https://torahanytime.com/speakers/451"
+      },
+      {
+        "name": "שיעורים בעברית",
+        "url": "https://torahanytime.com/speakers/604"
+      }
+    ]
+  }
 }

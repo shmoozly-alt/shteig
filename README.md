@@ -118,6 +118,18 @@ FAIL store    Feldheim                             HTTP 404 (shown as a link)
 - **Today's step** tips and the **Paths to Grow** cards are also in this file.
 - **Learning Tools links:** edit `tools`. Each group has a `title` and `items` (name, url, short description, icon). Groups: Seforim libraries, Kashrus, Calendar & zmanim, Davening & learning together.
 
+## Featured: Reb Elimelech Biderman
+
+- The dark featured section near the top ("R' Biderman" in the menu) shows his newest clips from his YouTube channel (@RebMeilichBiderman), with the newest one large, plus this week's Torah Wellsprings and links to his TorahAnytime pages.
+- The channel is the first entry in `youtube` (section `biderman`). Links and the backup clips shown before the first update are in `biderman` in `config/sources.json`.
+
+## Shteig4Kids (`kids.html`)
+
+- A separate page for kids, linked from the colorful Shteig4Kids card on the home page and the "4Kids" menu button.
+- **Parsha stories:** Hidabroot's "The Weekly Parsha Story" for every parsha, in order, grouped by sefer, with this week's parsha at the top. The list is in `kids.parshiyos` in `config/sources.json`. Each hourly run also checks Hidabroot's playlist and adds new episodes by itself, including the parshiyos that don't have one yet.
+- **Story time:** TorahAnytime picks in `kids.storytime`. A pick with `"parsha"` is labeled "This week" or "Next week" automatically; a pick with `"when": "Chanukah"` (or another yom tov name) only shows during that yom tov.
+- The update file copies every `.html` page (`cp *.html _site/`), so new pages are published automatically.
+
 ## Videos while scrolling
 
 - Three dark "Watch" strips sit between sections (`watch1`, `watch2`, `watch3` in `index.html`). They fill themselves with the newest videos that aren't already shown higher up.
