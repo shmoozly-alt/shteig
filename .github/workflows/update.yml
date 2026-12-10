@@ -36,7 +36,7 @@ jobs:
         run: node scripts/update.mjs
       - name: Assemble site
         run: |
-          cp index.html _site/
+          cp *.html _site/
           cp -r assets config _site/
           [ -f CNAME ] && cp CNAME _site/ || true
           touch _site/.nojekyll
