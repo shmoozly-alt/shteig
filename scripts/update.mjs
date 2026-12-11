@@ -266,7 +266,7 @@ async function main() {
 
   // 6) Today's learning: every daily learning schedule, parsha, Shnayim Mikra and holidays (computed locally)
   let today = prev.today || null;
-  try { today = buildLearning(); log(true, 'learning', 'Daily learning schedules', `${Object.keys(today.days).length} days`); }
+  try { today = buildLearning(cfg); log(true, 'learning', 'Daily learning schedules', `${Object.keys(today.days).length} days`); }
   catch (e) { log(false, 'learning', 'Daily learning schedules', e.message); }
 
   // 7) Shteig4Kids: newest episodes of the Weekly Parsha Story playlist, matched to their parsha
@@ -334,7 +334,7 @@ function parshaFor(hd) {
   const ley = getLeyningForParshaHaShavua(ev, false);
   return { ev, aliyot: ley.fullkriyah || ley.aliyot || {}, shabbos: ev.getDate() };
 }
-function buildLearning() {
+function buildLearning(cfg = {}) {
   const days = {};
   const base = new Date(); base.setUTCHours(12, 0, 0, 0);
   for (let i = -2; i <= 8; i++) {
@@ -366,8 +366,10 @@ function buildLearning() {
       const t = p.aliyot['1'], z = p.aliyot['7'];
       if (t && z) parsha.url = `https://www.sefaria.org/${sefariaRange(t.k, t.b, z.e)}?lang=bi`;
     }
-    const holidays = HebrewCalendar.calendar({ start: hd, end: hd, il: false })
-      .filter((e) => !(e.getFlags() & (flags.PARSHA_HASHAVUA | flags.DAF_YOMI)))
+    const skip = (cfg.hideHolidays || []).map((x) => String(x).toLowerCase());
+    const holidays = HebrewCalendar.calendar({ start: hd, end: hd, il: false, noModern: true })
+      .filter((e) => !(e.getFlags() & (flags.PARSHA_HASHAVUA | flags.DAF_YOMI | flags.MODERN_HOLIDAY)))
+      .filter((e) => !skip.some((x) => e.getDesc().toLowerCase().includes(x) || e.render('en').toLowerCase().includes(x)))
       .map((e) => ({ en: e.render('en'), he: e.render('he') }));
     days[key] = { dow, dayHe: DAYS_HE[dow], hdate: hd.render('en'), hdateHe: hd.renderGematriya(), groups, parsha, aliyah, holidays };
   }
@@ -384,5 +386,5 @@ function hiddenMatcher(list) {
     const m = /(?:v=|youtu\.be\/|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/.exec(s);
     if (m) ids.add(m[1]); else if (/^[\w-]{11}$/.test(s)) ids.add(s); else words.push(s.toLowerCase());
   }
-  return (v) => ids.has(v.id) || words.some((w) => `${v.title || ''} ${v.speaker || ''}`.toLowerCase().includes(w));
+  return (v) => ids.has(v.id) || words.some((w) => `${v.title || ''} ${v.speaker || ''} ${v.channel || ''}`.toLowerCase().includes(w));
 }

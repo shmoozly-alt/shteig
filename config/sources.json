@@ -1,6 +1,11 @@
 {
-  "hideVideos": ["https://www.youtube.com/watch?v=PJABRyDoWgE"],
+  "hideVideos": [
+    "YY Jacobson"
+  ],
   "_hideVideosHelp": "To hide a video everywhere on Shteig, paste its YouTube link (or a few words from its title) between quotes inside hideVideos, e.g. \"hideVideos\": [\"https://www.youtube.com/watch?v=XXXXXXXXXXX\", \"words from a title\"]. Separate entries with commas.",
+  "hideHolidays": [
+    "Chag HaBanot"
+  ],
   "sections": [
     {
       "id": "today",
@@ -110,13 +115,6 @@
       "section": "shiurim",
       "desc": "Parsha, Q&A, hashkafa and Torah articles",
       "feed": true
-    },
-    {
-      "name": "TheYeshiva.net",
-      "url": "https://www.theyeshiva.net",
-      "section": "shiurim",
-      "desc": "Classes from Rabbi YY Jacobson",
-      "feed": false
     },
     {
       "name": "Kol Halashon",
@@ -280,13 +278,14 @@
       "handle": "@RebMeilichBiderman"
     },
     {
-      "name": "TorahAnytime",
-      "id": "UC7BFmSXP4mHMNSvWUaqg2uQ",
-      "section": "shiurim"
+      "name": "Rav Asher Weiss",
+      "id": "UC5WgSWUKh-I_G-rDCYanTsg",
+      "section": "shiurim",
+      "handle": "@HaravAsherWeiss"
     },
     {
-      "name": "Rabbi YY Jacobson",
-      "id": "UCwiVeBUpUQGOLhEd9DSMMrg",
+      "name": "TorahAnytime",
+      "id": "UC7BFmSXP4mHMNSvWUaqg2uQ",
       "section": "shiurim"
     },
     {
@@ -374,12 +373,6 @@
       "name": "The Parsha Podcast",
       "host": "Rabbi Yaakov Wolbe",
       "apple": "1163966747",
-      "topic": "Parsha & Torah"
-    },
-    {
-      "name": "All Classes",
-      "host": "Rabbi YY Jacobson",
-      "apple": "1092920184",
       "topic": "Parsha & Torah"
     },
     {
@@ -641,11 +634,6 @@
         "id": "8Sk32Jd57Ng",
         "title": "There's Only One Boss",
         "speaker": "Rabbi Fischel Schachter"
-      },
-      {
-        "id": "BCFZCXflJm4",
-        "title": "One of the Greatest Miracles of Jewish Survival",
-        "speaker": "Rabbi YY Jacobson"
       },
       {
         "id": "RPFYdqKDk2Q",
@@ -914,24 +902,29 @@
         "id": "wE1B6u4jF1U",
         "title": "Taking the Best Ones",
         "speaker": "R' Paysach Krohn"
-      },
-      {
-        "id": "BCFZCXflJm4",
-        "title": "One of the Greatest Miracles of Jewish Survival",
-        "speaker": "R' YY Jacobson"
-      },
-      {
-        "id": "KMkG5ox-Vog",
-        "title": "The Story of the Beard and the Jew",
-        "speaker": "R' YY Jacobson"
-      },
-      {
-        "id": "Kc7GKyvfN3s",
-        "title": "A Major Secret in a Successful Marriage",
-        "speaker": "R' YY Jacobson"
       }
     ],
     "lectures": [
+      {
+        "url": "https://torahanytime.com/lectures/459262",
+        "title": "There Are No Bad Questions, Part 1",
+        "speaker": "R' Shraga Kallus"
+      },
+      {
+        "url": "https://launch.torahanytime.com/lectures/448514",
+        "title": "Shavuos: Giving It Over to My Children",
+        "speaker": "R' Shraga Kallus"
+      },
+      {
+        "url": "https://www.torahanytime.com/lectures/397388",
+        "title": "Yom Kippur: He'll Never Laugh at Us",
+        "speaker": "R' Shraga Kallus"
+      },
+      {
+        "url": "https://torahanytime.com/speakers/1143",
+        "title": "Every shiur from Rabbi Shraga Kallus",
+        "speaker": "R' Shraga Kallus"
+      },
       {
         "url": "https://torahanytime.com/lectures/298147",
         "title": "Ahavas Yisroel (Living Lessons animated)",

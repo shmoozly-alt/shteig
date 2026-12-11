@@ -6,7 +6,7 @@ Shiurim, podcasts, moving music, seforim and paths to grow, gathered every hour 
 
 - **Every hour** GitHub runs `scripts/update.mjs`. It checks every source in `config/sources.json` and republishes the site:
   - **Articles** from Torah and inspiration sites (RSS), in English and Hebrew (Olamot, Yeshiva.org.il, Meir TV, Hidabroot…)
-  - **YouTube videos** from shiur and music channels (TorahAnytime, Rabbi YY Jacobson, Chazaq, Baruch Levine, Avraham Fried, Shwekey, Ishay Ribo…). They play right on the page.
+  - **YouTube videos** from shiur and music channels (Rav Asher Weiss, TorahAnytime, Chazaq, Baruch Levine, Avraham Fried, Shwekey, Ishay Ribo…). They play right on the page.
   - **Podcast episodes**, found through Apple Podcasts. They play in the player at the bottom of the page. Shows marked `"filter": "torah-only"` (Meaningful People and Living Lchaim's Inspiration for the Nation) only show episodes about Torah, rabbanim and growth: an episode must mention a Torah word (rabbi, rosh yeshiva, emunah, Torah, yeshiva…) and none of the blocked topics (divorce, politics, court cases, abuse, addiction…). The word lists are `episodeFilter` in `config/sources.json`; add an exact title to `blockedTitles` to hide any episode that slips through.
   - **TorahAnytime:** the newest shiurim from TorahAnytime's YouTube channel, sorted by speaker, play right on the page, plus a hand-picked "Best of TorahAnytime" row (`torahanytime` in `config/sources.json`) and links to shiurim on torahanytime.com.
   - **New seforim** from stores built on Shopify (Judaica Square, Israel Bookshop, Seforim Place…). "Buy" opens the store's own product page.

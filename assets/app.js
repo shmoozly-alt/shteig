@@ -168,7 +168,7 @@
     let heb = '';
     try { heb = new Intl.DateTimeFormat('en-u-ca-hebrew', { day: 'numeric', month: 'long', year: 'numeric' }).format(now); } catch (e) { /* older browser */ }
     $('hd').innerHTML = `<b>${esc(DAYS[now.getDay()])}</b> · ${esc(now.toLocaleDateString('en-US', { month: 'long', day: 'numeric' }))} · ${esc(d ? d.hdate.replace(/(\d+)(st|nd|rd|th) of /, '$1 ') : heb)}${d ? `<span class="hdhe"><i class="sep"> · </i><bdi lang="he">${esc(d.dayHe)}, ${esc(d.hdateHe)}</bdi></span>` : ''}`;
-    $('hol').innerHTML = d ? (d.holidays || []).map((h) => `<span>${esc(h.en)} <i lang="he" dir="rtl">${esc(h.he)}</i></span>`).join('') : '';
+    $('hol').innerHTML = d ? (d.holidays || []).filter((h) => !(cfg.hideHolidays || []).some((x) => String(h.en).toLowerCase().includes(String(x).toLowerCase()))).map((h) => `<span>${esc(h.en)} <i lang="he" dir="rtl">${esc(h.he)}</i></span>`).join('') : '';
 
     // quote of the day: same quote for everyone all day, a new one each day
     const qs = cfg.quotes || [];
@@ -611,7 +611,7 @@
     const L = cfg.hideVideos || []; if (!L.length) return;
     const ids = new Set(), words = [];
     for (const raw of L) { const t = String(raw).trim(); if (!t) continue; const m = /(?:v=|youtu\.be\/|\/shorts\/|\/embed\/|\/live\/)([\w-]{11})/.exec(t); if (m) ids.add(m[1]); else if (/^[\w-]{11}$/.test(t)) ids.add(t); else words.push(t.toLowerCase()); }
-    const hid = (v) => v && (ids.has(v.id) || words.some((w) => `${v.title || ''} ${v.speaker || ''}`.toLowerCase().includes(w)));
+    const hid = (v) => v && (ids.has(v.id) || words.some((w) => `${v.title || ''} ${v.speaker || ''} ${v.channel || ''}`.toLowerCase().includes(w)));
     data.videos = (data.videos || []).filter((v) => !hid(v));
     if (cfg.featured) for (const k of ['talks', 'songs']) if (Array.isArray(cfg.featured[k])) cfg.featured[k] = cfg.featured[k].filter((v) => !hid(v));
     if (cfg.torahanytime && Array.isArray(cfg.torahanytime.best)) cfg.torahanytime.best = cfg.torahanytime.best.filter((v) => !hid(v));
